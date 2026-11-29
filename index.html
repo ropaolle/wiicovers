@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wii Covers — Gallery</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f3f5f8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    header {
+      padding: 2.5rem 1.5rem 1.75rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: -0.04em;
+    }
+
+    header p {
+      margin: 0.6rem 0 0;
+      color: #647087;
+    }
+
+    main {
+      width: min(1200px, 100%);
+      margin: 0 auto;
+      padding: 0 1.5rem 3rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .gallery-section {
+      margin-top: 2.5rem;
+    }
+
+    .gallery-section:first-child {
+      margin-top: 0;
+    }
+
+    .gallery-section h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      letter-spacing: -0.02em;
+    }
+
+    figure {
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid #e1e6ed;
+      border-radius: 0.15rem;
+      background: #fff;
+      box-shadow: 0 3px 12px rgb(23 32 51 / 7%);
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: contain;
+      background: #e9edf2;
+    }
+
+    figcaption {
+      padding: 0.75rem;
+      font-weight: 600;
+      line-height: 1.4;
+      font-size: 0.75rem;
+      /* display: none; */
+    }
+
+    @media (max-width: 700px) {
+      main {
+        padding-right: 1rem;
+        padding-left: 1rem;
+      }
+
+      .gallery {
+        gap: 0.5rem;
+      }
+
+      figcaption {
+        padding: 0.4rem;
+        font-size: 0.5rem;
+      }
+    }
+
+    .dvd-front {
+      /* Standard DVD front cover ratio (129mm x 183mm ≈ 1 : 1.42) */
+      width: 100%;
+      aspect-ratio: 129 / 183;
+
+      /* Crops the image to fill the container without stretching */
+      object-fit: cover;
+
+      /* Anchors the crop to the right side where the front cover is located */
+      object-position: right center;
+
+      display: block;
+    }
+
+    .cover-link {
+      display: block;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 2vh 2vw;
+      background: rgb(10 14 22 / 92%);
+    }
+
+    .lightbox:target {
+      display: flex;
+    }
+
+    .lightbox img {
+      width: auto;
+      max-width: 96vw;
+      height: auto;
+      max-height: 96vh;
+      aspect-ratio: auto;
+      object-fit: contain;
+      background: transparent;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 1rem;
+      right: 1.25rem;
+      color: #fff;
+      font-size: 2rem;
+      line-height: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Wii Covers</h1>
+    <p>A collection of classic game covers</p>
+  </header>
+
+  <main>
+    <div id="gallery">
+      <section class="gallery-section" aria-labelledby="wii-heading">
+        <h2 id="wii-heading">Wii</h2>
+        <div class="gallery" aria-label="Wii game cover gallery">
+          <figure>
+            <a class="cover-link" href="#full-rayman-origins" aria-label="Show full-size Rayman Origins cover">
+              <img class="dvd-front" src="gallery/wii/wii_raymanorigins.webp" alt="Rayman Origins cover">
+            </a>
+            <figcaption>Rayman Origins</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-another-code-r"
+              aria-label="Show full-size Another Code: R - A Journey into Lost Memories">
+              <img class="dvd-front" src="gallery/wii/5c80ca75-205a-4c16-8bab-fecd4ad68f2f.webp"
+                alt="Another Code: R cover">
+            </a>
+            <figcaption>Another Code: R - A Journey into Lost Memories</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-lego-star-wars-iii"
+              aria-label="Show full-size LEGO Star Wars III: The Clone Wars">
+              <img class="dvd-front" src="gallery/wii/18e8daa7-e493-4ad7-957a-a10401458465.webp"
+                alt="LEGO Star Wars III: The Clone Wars cover">
+            </a>
+            <figcaption>LEGO Star Wars III: The Clone Wars</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-call-of-duty-black-ops"
+              aria-label="Show full-size Call of Duty: Black Ops">
+              <img class="dvd-front" src="gallery/wii/Call_of_Duty_Black_Ops_DVD_NTSC_Custom_f3.webp"
+                alt="Call of Duty: Black Ops cover">
+            </a>
+            <figcaption>Call of Duty: Black Ops</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-chocobos-dungeon"
+              aria-label="Show full-size Final Fantasy Fables: Chocobo's Dungeon">
+              <img class="dvd-front" src="gallery/wii/Final-Fantasy-Fables-Chocobos-Dungeon-PAL-Wii-FULL.webp"
+                alt="Final Fantasy Fables: Chocobo's Dungeon cover">
+            </a>
+            <figcaption>Final Fantasy Fables: Chocobo's Dungeon</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-chocobos-dungeon-alternate"
+              aria-label="Show full-size Final Fantasy Fables: Chocobo's Dungeon alternate cover">
+              <img class="dvd-front" src="gallery/wii/b720db0e-411e-4ae4-a851-d8cb1e8c5d6a.webp"
+                alt="Final Fantasy Fables: Chocobo's Dungeon alternate cover">
+            </a>
+            <figcaption>Final Fantasy Fables: Chocobo's Dungeon (Alternate Cover)</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-pinball-hall-of-fame"
+              aria-label="Show full-size Pinball Hall of Fame: The Williams Collection">
+              <img class="dvd-front" src="gallery/wii/Pinball-Hall-Of-Fame-The-Williams-Collection-NTSC-Wii-FULL.webp"
+                alt="Pinball Hall of Fame: The Williams Collection cover">
+            </a>
+            <figcaption>Pinball Hall of Fame: The Williams Collection</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-phantom-brave" aria-label="Show full-size Phantom Brave: We Meet Again">
+              <img class="dvd-front" src="gallery/wii/ed447710-f725-4402-829c-44897fceeff3.webp"
+                alt="Phantom Brave: We Meet Again cover">
+            </a>
+            <figcaption>Phantom Brave: We Meet Again</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-ar-crise-fantasia" aria-label="Show full-size Arc Rise Fantasia">
+              <img class="dvd-front" src="gallery/wii/nintendo_wii.arcrisefantasia_US.1622454512544960803.webp"
+                alt="Arc Rise Fantasia cover">
+            </a>
+            <figcaption>Arc Rise Fantasia</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-a-boy-and-his-blob" aria-label="Show full-size A Boy and His Blob">
+              <img class="dvd-front" src="gallery/wii/nintendo_wii.boyandhisbloba_GB.1639515766132800687.webp"
+                alt="A Boy and His Blob cover">
+            </a>
+            <figcaption>A Boy and His Blob</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-de-blobby-2" aria-label="Show full-size de Blob 2">
+              <img class="dvd-front" src="gallery/wii/nintendo_wii.deblob2_US.17578188211117427605.webp"
+                alt="de Blob 2 cover">
+            </a>
+            <figcaption>de Blob 2</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-lego-star-wars-complete-saga"
+              aria-label="Show full-size LEGO Star Wars: The Complete Saga">
+              <img class="dvd-front"
+                src="gallery/wii/nintendo_wii.legostarwarsthecompletesaga_US.16225826571066210694.webp"
+                alt="LEGO Star Wars: The Complete Saga cover">
+            </a>
+            <figcaption>LEGO Star Wars: The Complete Saga</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-monster-hunter-tri" aria-label="Show full-size Monster Hunter Tri">
+              <img class="dvd-front" src="gallery/wii/nintendo_wii.monsterhuntertri_US.16397571191213604393.webp"
+                alt="Monster Hunter Tri cover">
+            </a>
+            <figcaption>Monster Hunter Tri</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-rune-factory-tides"
+              aria-label="Show full-size Rune Factory: Tides of Destiny">
+              <img class="dvd-front"
+                src="gallery/wii/nintendo_wii.runefactorytidesofdestiny_US.1705049563526184098.webp"
+                alt="Rune Factory: Tides of Destiny cover">
+            </a>
+            <figcaption>Rune Factory: Tides of Destiny</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-donkey-kong-country-returns"
+              aria-label="Show full-size Donkey Kong Country Returns">
+              <img class="dvd-front" src="gallery/wii/wii_donkeykongcountryreturns.webp"
+                alt="Donkey Kong Country Returns cover">
+            </a>
+            <figcaption>Donkey Kong Country Returns</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-dragon-quest-swords"
+              aria-label="Show full-size Dragon Quest Swords: The Masked Queen and the Tower of Mirrors">
+              <img class="dvd-front" src="gallery/wii/wii_dragonquestswords_jp.webp" alt="Dragon Quest Swords cover">
+            </a>
+            <figcaption>Dragon Quest Swords: The Masked Queen and the Tower of Mirrors</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-fire-emblem-radiant-dawn"
+              aria-label="Show full-size Fire Emblem: Radiant Dawn">
+              <img class="dvd-front" src="gallery/wii/wii_fireemblemradiantdawn.webp"
+                alt="Fire Emblem: Radiant Dawn cover">
+            </a>
+            <figcaption>Fire Emblem: Radiant Dawn</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-fragile-dreams"
+              aria-label="Show full-size Fragile Dreams: Farewell Ruins of the Moon">
+              <img class="dvd-front" src="gallery/wii/wii_fragile-dreams-farewell-ruins-of-the-moon.webp"
+                alt="Fragile Dreams: Farewell Ruins of the Moon cover">
+            </a>
+            <figcaption>Fragile Dreams: Farewell Ruins of the Moon</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-kirbys-return" aria-label="Show full-size Kirby's Epic Yarn">
+              <img class="dvd-front" src="gallery/wii/wii_kirbysepicyarn.webp" alt="Kirby's Epic Yarn cover">
+            </a>
+            <figcaption>Kirby's Epic Yarn</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-klonoa" aria-label="Show full-size Klonoa">
+              <img class="dvd-front" src="gallery/wii/wii_klonoa_ca.webp" alt="Klonoa cover">
+            </a>
+            <figcaption>Klonoa</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-the-last-story" aria-label="Show full-size The Last Story">
+              <img class="dvd-front" src="gallery/wii/wii_laststory.webp" alt="The Last Story cover">
+            </a>
+            <figcaption>The Last Story</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-metroid-prime-trilogy" aria-label="Show full-size Metroid Prime Trilogy">
+              <img class="dvd-front" src="gallery/wii/wii_metroidprimetrilogy.webp" alt="Metroid Prime Trilogy cover">
+            </a>
+            <figcaption>Metroid Prime Trilogy</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-new-super-mario-bros-wii"
+              aria-label="Show full-size New Super Mario Bros. Wii">
+              <img class="dvd-front" src="gallery/wii/wii_newsupermariobroswii.webp"
+                alt="New Super Mario Bros. Wii cover">
+            </a>
+            <figcaption>New Super Mario Bros. Wii</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-opoona" aria-label="Show full-size Opoona">
+              <img class="dvd-front" src="gallery/wii/wii_opoona_ca.webp" alt="Opoona cover">
+            </a>
+            <figcaption>Opoona</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-pandora-tower" aria-label="Show full-size Pandora's Tower">
+              <img class="dvd-front" src="gallery/wii/wii_pandorastower.webp" alt="Pandora's Tower cover">
+            </a>
+            <figcaption>Pandora's Tower</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-rayman-raving-rabbids" aria-label="Show full-size Rayman Raving Rabbids">
+              <img class="dvd-front" src="gallery/wii/wii_raymanravingrabbids.webp" alt="Rayman Raving Rabbids cover">
+            </a>
+            <figcaption>Rayman Raving Rabbids</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-super-mario-galaxy" aria-label="Show full-size Super Mario Galaxy">
+              <img class="dvd-front" src="gallery/wii/wii_supermariogalaxy.webp" alt="Super Mario Galaxy cover">
+            </a>
+            <figcaption>Super Mario Galaxy</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-super-mario-galaxy-2" aria-label="Show full-size Super Mario Galaxy 2">
+              <img class="dvd-front" src="gallery/wii/wii_supermariogalaxy2.webp" alt="Super Mario Galaxy 2 cover">
+            </a>
+            <figcaption>Super Mario Galaxy 2</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-super-paper-mario" aria-label="Show full-size Super Paper Mario">
+              <img class="dvd-front" src="gallery/wii/wii_superpapermario_ca.webp" alt="Super Paper Mario cover">
+            </a>
+            <figcaption>Super Paper Mario</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-tales-of-symphonia"
+              aria-label="Show full-size Tales of Symphonia: Dawn of the New World">
+              <img class="dvd-front" src="gallery/wii/wii_talesofsymphoniadawnofthenewworld_eu.webp"
+                alt="Tales of Symphonia: Dawn of the New World cover">
+            </a>
+            <figcaption>Tales of Symphonia: Dawn of the New World</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-skyward-sword"
+              aria-label="Show full-size The Legend of Zelda: Skyward Sword">
+              <img class="dvd-front" src="gallery/wii/wii_thelegendofzeldaskywardsword.webp"
+                alt="The Legend of Zelda: Skyward Sword cover">
+            </a>
+            <figcaption>The Legend of Zelda: Skyward Sword</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-twilight-princess"
+              aria-label="Show full-size The Legend of Zelda: Twilight Princess">
+              <img class="dvd-front" src="gallery/wii/wii_thelegendofzeldatwilightprincess.webp"
+                alt="The Legend of Zelda: Twilight Princess cover">
+            </a>
+            <figcaption>The Legend of Zelda: Twilight Princess</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-wii-sports-resort" aria-label="Show full-size Wii Sports Resort">
+              <img class="dvd-front" src="gallery/wii/wii_wii-sports-resort.webp" alt="Wii Sports Resort cover">
+            </a>
+            <figcaption>Wii Sports Resort</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-xenoblade" aria-label="Show full-size Xenoblade Chronicles">
+              <img class="dvd-front" src="gallery/wii/wii_xenobladechronicles_eu.webp" alt="Xenoblade Chronicles cover">
+            </a>
+            <figcaption>Xenoblade Chronicles</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-zack-and-wiki"
+              aria-label="Show full-size Zack &amp; Wiki: Quest for Barbaros' Treasure">
+              <img class="dvd-front" src="gallery/wii/wii_zackwikiquestforbarbarostreasure.webp"
+                alt="Zack and Wiki: Quest for Barbaros' Treasure cover">
+            </a>
+            <figcaption>Zack &amp; Wiki: Quest for Barbaros' Treasure</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gamecube-heading">
+        <h2 id="gamecube-heading">GameCube</h2>
+        <div class="gallery" aria-label="GameCube game cover gallery">
+          <figure>
+            <a class="cover-link" href="#full-animal-crossing" aria-label="Show full-size Animal Crossing cover">
+              <img class="dvd-front" src="gallery/gc/Animal_Crossing.webp" alt="Animal Crossing cover">
+            </a>
+            <figcaption>Animal Crossing</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-harvest-moon"
+              aria-label="Show full-size Harvest Moon: A Wonderful Life cover">
+              <img class="dvd-front" src="gallery/gc/Harvest_Moon_A_Wonderful_Life.webp"
+                alt="Harvest Moon: A Wonderful Life cover">
+            </a>
+            <figcaption>Harvest Moon: A Wonderful Life</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-zelda"
+              aria-label="Show full-size The Legend of Zelda: Collector's Edition cover">
+              <img class="dvd-front" src="gallery/gc/The_Legend_of_Zelda_Collectors_Edition.webp"
+                alt="The Legend of Zelda: Collector's Edition cover">
+            </a>
+            <figcaption>The Legend of Zelda: Collector's Edition</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-paper-mario"
+              aria-label="Show full-size Paper Mario: The Thousand-Year Door cover">
+              <img class="dvd-front" src="gallery/gc/Paper_Mario_The_Thousand-Year_Door.webp"
+                alt="Paper Mario: The Thousand-Year Door cover">
+            </a>
+            <figcaption>Paper Mario: The Thousand-Year Door</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="wiiware-heading">
+        <h2 id="wiiware-heading">WiiWare</h2>
+        <div class="gallery" aria-label="WiiWare game cover gallery">
+          <figure>
+            <a class="cover-link" href="#full-phoenix-wright"
+              aria-label="Show full-size Phoenix Wright: Ace Attorney cover">
+              <img src="gallery/wiiware/0f262629-111c-4e07-b65d-128626d08d0c.webp"
+                alt="Phoenix Wright: Ace Attorney cover">
+            </a>
+            <figcaption>Phoenix Wright: Ace Attorney</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-homestuck-runner"
+              aria-label="Show full-size Strong Bad's Cool Game for Attractive People cover">
+              <img src="gallery/wiiware/18d1efaf-143c-40c5-9a71-b93e6c89b06b.webp"
+                alt="Strong Bad's Cool Game for Attractive People cover">
+            </a>
+            <figcaption>Strong Bad's Cool Game for Attractive People</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-hydroventure" aria-label="Show full-size Hydroventure cover">
+              <img src="gallery/wiiware/42644284-d593-490e-902a-ba62e6451555.webp" alt="Hydroventure cover">
+            </a>
+            <figcaption>Hydroventure</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-bejeweled-2" aria-label="Show full-size Bejeweled 2 cover">
+              <img src="gallery/wiiware/6415a1f9-d376-4b9e-92a9-5ef9d70dd2d9.webp" alt="Bejeweled 2 cover">
+            </a>
+            <figcaption>Bejeweled 2</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-fluidity" aria-label="Show full-size Fluidity cover">
+              <img src="gallery/wiiware/876be3f6-15bb-4830-964f-025ba318fec9.webp" alt="Fluidity cover">
+            </a>
+            <figcaption>Fluidity</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-cave-story" aria-label="Show full-size Cave Story cover">
+              <img src="gallery/wiiware/895c088b-7edc-4841-bd29-a7361c415be3.webp" alt="Cave Story cover">
+            </a>
+            <figcaption>Cave Story</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-lostwinds" aria-label="Show full-size LostWinds cover">
+              <img src="gallery/wiiware/c58f0af5-6a4a-4549-ae88-576f88d8fed0.webp" alt="LostWinds cover">
+            </a>
+            <figcaption>LostWinds</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-final-fantasy-iv"
+              aria-label="Show full-size Final Fantasy IV: The After Years cover">
+              <img src="gallery/wiiware/c8a10293-5452-4ab3-a588-e4290285eed5.webp"
+                alt="Final Fantasy IV: The After Years cover">
+            </a>
+            <figcaption>Final Fantasy IV: The After Years</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-monkey-island"
+              aria-label="Show full-size Tales of Monkey Island: Chapter 3 cover">
+              <img src="gallery/wiiware/d9316731-66dd-45ae-8aaf-dfc44e10656a.webp"
+                alt="Tales of Monkey Island: Chapter 3 cover">
+            </a>
+            <figcaption>Tales of Monkey Island: Chapter 3</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-world-of-goo" aria-label="Show full-size World of Goo cover">
+              <img src="gallery/wiiware/f01ae51f-28ff-4b89-82dc-173397ee3991.webp" alt="World of Goo cover">
+            </a>
+            <figcaption>World of Goo</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-lostwinds-winter"
+              aria-label="Show full-size LostWinds: Winter of the Melodies cover">
+              <img src="gallery/wiiware/f9bb2759-f616-40f0-b2d1-be552f7a7caf.webp"
+                alt="LostWinds: Winter of the Melodies cover">
+            </a>
+            <figcaption>LostWinds: Winter of the Melodies</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script>
+    document.querySelectorAll('.gallery-section .gallery').forEach((gallery) => {
+      const games = Array.from(gallery.querySelectorAll('figure'));
+      games.sort((a, b) => {
+        const nameA = a.querySelector('figcaption')?.textContent.trim() ?? '';
+        const nameB = b.querySelector('figcaption')?.textContent.trim() ?? '';
+        return nameA.localeCompare(nameB, undefined, { sensitivity: 'base' });
+      });
+      games.forEach((game) => gallery.appendChild(game));
+    });
+  </script>
+  <a class="lightbox" id="full-animal-crossing" href="#gallery" aria-label="Close full-size image: Animal Crossing">
+    <img src="gallery/gc/Animal_Crossing.webp" alt="Animal Crossing cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-harvest-moon" href="#gallery"
+    aria-label="Close full-size image: Harvest Moon: A Wonderful Life">
+    <img src="gallery/gc/Harvest_Moon_A_Wonderful_Life.webp" alt="Harvest Moon: A Wonderful Life cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-zelda" href="#gallery"
+    aria-label="Close full-size image: The Legend of Zelda: Collector's Edition">
+    <img src="gallery/gc/The_Legend_of_Zelda_Collectors_Edition.webp" alt="The Legend of Zelda: Collector's Edition cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-paper-mario" href="#gallery"
+    aria-label="Close full-size image: Paper Mario: The Thousand-Year Door">
+    <img src="gallery/gc/Paper_Mario_The_Thousand-Year_Door.webp"
+      alt="Paper Mario: The Thousand-Year Door cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-rayman-origins" href="#gallery" aria-label="Close full-size image: Rayman Origins">
+    <img src="gallery/wii/wii_raymanorigins.webp" alt="Rayman Origins cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-another-code-r" href="#gallery" aria-label="Close full-size image: Another Code R"><img
+      src="gallery/wii/5c80ca75-205a-4c16-8bab-fecd4ad68f2f.webp" alt="Another Code R cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-lego-star-wars-iii" href="#gallery"
+    aria-label="Close full-size image: LEGO Star Wars III"><img
+      src="gallery/wii/18e8daa7-e493-4ad7-957a-a10401458465.webp" alt="LEGO Star Wars III cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-call-of-duty-black-ops" href="#gallery"
+    aria-label="Close full-size image: Call of Duty Black Ops"><img
+      src="gallery/wii/Call_of_Duty_Black_Ops_DVD_NTSC_Custom_f3.webp" alt="Call of Duty Black Ops cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-chocobos-dungeon" href="#gallery"
+    aria-label="Close full-size image: Chocobo's Dungeon"><img
+      src="gallery/wii/Final-Fantasy-Fables-Chocobos-Dungeon-PAL-Wii-FULL.webp" alt="Chocobo's Dungeon cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-chocobos-dungeon-alternate" href="#gallery"
+    aria-label="Close full-size alternate image: Chocobo's Dungeon"><img
+      src="gallery/wii/b720db0e-411e-4ae4-a851-d8cb1e8c5d6a.webp" alt="Chocobo's Dungeon alternate cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-pinball-hall-of-fame" href="#gallery"
+    aria-label="Close full-size image: Pinball Hall of Fame"><img
+      src="gallery/wii/Pinball-Hall-Of-Fame-The-Williams-Collection-NTSC-Wii-FULL.webp"
+      alt="Pinball Hall of Fame cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-phantom-brave" href="#gallery" aria-label="Close full-size image: Phantom Brave"><img
+      src="gallery/wii/ed447710-f725-4402-829c-44897fceeff3.webp" alt="Phantom Brave cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-ar-crise-fantasia" href="#gallery"
+    aria-label="Close full-size image: Arc Rise Fantasia"><img
+      src="gallery/wii/nintendo_wii.arcrisefantasia_US.1622454512544960803.webp" alt="Arc Rise Fantasia cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-a-boy-and-his-blob" href="#gallery"
+    aria-label="Close full-size image: A Boy and His Blob"><img
+      src="gallery/wii/nintendo_wii.boyandhisbloba_GB.1639515766132800687.webp" alt="A Boy and His Blob cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-de-blobby-2" href="#gallery" aria-label="Close full-size image: de Blob 2"><img
+      src="gallery/wii/nintendo_wii.deblob2_US.17578188211117427605.webp" alt="de Blob 2 cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-lego-star-wars-complete-saga" href="#gallery"
+    aria-label="Close full-size image: LEGO Star Wars Complete Saga"><img
+      src="gallery/wii/nintendo_wii.legostarwarsthecompletesaga_US.16225826571066210694.webp"
+      alt="LEGO Star Wars Complete Saga cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-monster-hunter-tri" href="#gallery"
+    aria-label="Close full-size image: Monster Hunter Tri"><img
+      src="gallery/wii/nintendo_wii.monsterhuntertri_US.16397571191213604393.webp" alt="Monster Hunter Tri cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-rune-factory-tides" href="#gallery"
+    aria-label="Close full-size image: Rune Factory Tides of Destiny"><img
+      src="gallery/wii/nintendo_wii.runefactorytidesofdestiny_US.1705049563526184098.webp"
+      alt="Rune Factory Tides of Destiny cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-donkey-kong-country-returns" href="#gallery"
+    aria-label="Close full-size image: Donkey Kong Country Returns"><img
+      src="gallery/wii/wii_donkeykongcountryreturns.webp" alt="Donkey Kong Country Returns cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-dragon-quest-swords" href="#gallery"
+    aria-label="Close full-size image: Dragon Quest Swords"><img src="gallery/wii/wii_dragonquestswords_jp.webp"
+      alt="Dragon Quest Swords cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-fire-emblem-radiant-dawn" href="#gallery"
+    aria-label="Close full-size image: Fire Emblem Radiant Dawn"><img src="gallery/wii/wii_fireemblemradiantdawn.webp"
+      alt="Fire Emblem Radiant Dawn cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-fragile-dreams" href="#gallery" aria-label="Close full-size image: Fragile Dreams"><img
+      src="gallery/wii/wii_fragile-dreams-farewell-ruins-of-the-moon.webp" alt="Fragile Dreams cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-kirbys-return" href="#gallery" aria-label="Close full-size image: Kirby's Epic Yarn"><img
+      src="gallery/wii/wii_kirbysepicyarn.webp" alt="Kirby's Epic Yarn cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-klonoa" href="#gallery" aria-label="Close full-size image: Klonoa"><img
+      src="gallery/wii/wii_klonoa_ca.webp" alt="Klonoa cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-the-last-story" href="#gallery" aria-label="Close full-size image: The Last Story"><img
+      src="gallery/wii/wii_laststory.webp" alt="The Last Story cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-metroid-prime-trilogy" href="#gallery"
+    aria-label="Close full-size image: Metroid Prime Trilogy"><img src="gallery/wii/wii_metroidprimetrilogy.webp"
+      alt="Metroid Prime Trilogy cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-new-super-mario-bros-wii" href="#gallery"
+    aria-label="Close full-size image: New Super Mario Bros Wii"><img src="gallery/wii/wii_newsupermariobroswii.webp"
+      alt="New Super Mario Bros Wii cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-opoona" href="#gallery" aria-label="Close full-size image: Opoona"><img
+      src="gallery/wii/wii_opoona_ca.webp" alt="Opoona cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-pandora-tower" href="#gallery" aria-label="Close full-size image: Pandora's Tower"><img
+      src="gallery/wii/wii_pandorastower.webp" alt="Pandora's Tower cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-rayman-raving-rabbids" href="#gallery"
+    aria-label="Close full-size image: Rayman Raving Rabbids"><img src="gallery/wii/wii_raymanravingrabbids.webp"
+      alt="Rayman Raving Rabbids cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-super-mario-galaxy" href="#gallery"
+    aria-label="Close full-size image: Super Mario Galaxy"><img src="gallery/wii/wii_supermariogalaxy.webp"
+      alt="Super Mario Galaxy cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-super-mario-galaxy-2" href="#gallery"
+    aria-label="Close full-size image: Super Mario Galaxy 2"><img src="gallery/wii/wii_supermariogalaxy2.webp"
+      alt="Super Mario Galaxy 2 cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-super-paper-mario" href="#gallery"
+    aria-label="Close full-size image: Super Paper Mario"><img src="gallery/wii/wii_superpapermario_ca.webp"
+      alt="Super Paper Mario cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-tales-of-symphonia" href="#gallery"
+    aria-label="Close full-size image: Tales of Symphonia"><img
+      src="gallery/wii/wii_talesofsymphoniadawnofthenewworld_eu.webp" alt="Tales of Symphonia cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-skyward-sword" href="#gallery" aria-label="Close full-size image: Skyward Sword"><img
+      src="gallery/wii/wii_thelegendofzeldaskywardsword.webp" alt="Skyward Sword cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-twilight-princess" href="#gallery"
+    aria-label="Close full-size image: Twilight Princess"><img
+      src="gallery/wii/wii_thelegendofzeldatwilightprincess.webp" alt="Twilight Princess cover"><span
+      class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-wii-sports-resort" href="#gallery"
+    aria-label="Close full-size image: Wii Sports Resort"><img src="gallery/wii/wii_wii-sports-resort.webp"
+      alt="Wii Sports Resort cover"><span class="lightbox-close" aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-xenoblade" href="#gallery" aria-label="Close full-size image: Xenoblade Chronicles"><img
+      src="gallery/wii/wii_xenobladechronicles_eu.webp" alt="Xenoblade Chronicles cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-zack-and-wiki" href="#gallery" aria-label="Close full-size image: Zack and Wiki"><img
+      src="gallery/wii/wii_zackwikiquestforbarbarostreasure.webp" alt="Zack and Wiki cover"><span class="lightbox-close"
+      aria-hidden="true">&times;</span></a>
+  <a class="lightbox" id="full-phoenix-wright" href="#gallery"
+    aria-label="Close full-size image: Phoenix Wright: Ace Attorney">
+    <img src="gallery/wiiware/0f262629-111c-4e07-b65d-128626d08d0c.webp" alt="Phoenix Wright: Ace Attorney cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-homestuck-runner" href="#gallery"
+    aria-label="Close full-size image: Strong Bad's Cool Game for Attractive People">
+    <img src="gallery/wiiware/18d1efaf-143c-40c5-9a71-b93e6c89b06b.webp"
+      alt="Strong Bad's Cool Game for Attractive People cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-hydroventure" href="#gallery" aria-label="Close full-size image: Hydroventure">
+    <img src="gallery/wiiware/42644284-d593-490e-902a-ba62e6451555.webp" alt="Hydroventure cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-bejeweled-2" href="#gallery" aria-label="Close full-size image: Bejeweled 2">
+    <img src="gallery/wiiware/6415a1f9-d376-4b9e-92a9-5ef9d70dd2d9.webp" alt="Bejeweled 2 cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-fluidity" href="#gallery" aria-label="Close full-size image: Fluidity">
+    <img src="gallery/wiiware/876be3f6-15bb-4830-964f-025ba318fec9.webp" alt="Fluidity cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-cave-story" href="#gallery" aria-label="Close full-size image: Cave Story">
+    <img src="gallery/wiiware/895c088b-7edc-4841-bd29-a7361c415be3.webp" alt="Cave Story cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-lostwinds" href="#gallery" aria-label="Close full-size image: LostWinds">
+    <img src="gallery/wiiware/c58f0af5-6a4a-4549-ae88-576f88d8fed0.webp" alt="LostWinds cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-final-fantasy-iv" href="#gallery"
+    aria-label="Close full-size image: Final Fantasy IV: The After Years">
+    <img src="gallery/wiiware/c8a10293-5452-4ab3-a588-e4290285eed5.webp" alt="Final Fantasy IV: The After Years cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-monkey-island" href="#gallery"
+    aria-label="Close full-size image: Tales of Monkey Island: Chapter 3">
+    <img src="gallery/wiiware/d9316731-66dd-45ae-8aaf-dfc44e10656a.webp" alt="Tales of Monkey Island: Chapter 3 cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-world-of-goo" href="#gallery" aria-label="Close full-size image: World of Goo">
+    <img src="gallery/wiiware/f01ae51f-28ff-4b89-82dc-173397ee3991.webp" alt="World of Goo cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-lostwinds-winter" href="#gallery"
+    aria-label="Close full-size image: LostWinds: Winter of the Melodies">
+    <img src="gallery/wiiware/f9bb2759-f616-40f0-b2d1-be552f7a7caf.webp" alt="LostWinds: Winter of the Melodies cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+</body>
+
+</html>
