@@ -49,6 +49,20 @@
       gap: 1.25rem;
     }
 
+    .gallery-section {
+      margin-top: 2.5rem;
+    }
+
+    .gallery-section:first-child {
+      margin-top: 0;
+    }
+
+    .gallery-section h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      letter-spacing: -0.02em;
+    }
+
     figure {
       margin: 0;
       overflow: hidden;
@@ -70,7 +84,7 @@
       padding: 0.9rem 1rem 1rem;
       font-weight: 600;
       line-height: 1.4;
-      display: none;
+      /* display: none; */
     }
 
     @media (max-width: 700px) {
@@ -150,57 +164,184 @@
   </header>
 
   <main>
-    <section class="gallery" id="gallery" aria-label="Game cover gallery">
-      <figure>
-        <a class="cover-link" href="#full-animal-crossing" aria-label="Show full-size Animal Crossing cover">
-          <img class="dvd-front" src="gallery/gc_animalcrossing_pal_resultat.webp" alt="Animal Crossing cover">
-        </a>
-        <figcaption>Animal Crossing</figcaption>
-      </figure>
-      <figure>
-        <a class="cover-link" href="#full-harvest-moon" aria-label="Show full-size Harvest Moon: A Wonderful Life cover">
-          <img class="dvd-front" src="gallery/gc_harvestmoonawonderfullife_resultat.webp" alt="Harvest Moon: A Wonderful Life cover">
-        </a>
-        <figcaption>Harvest Moon: A Wonderful Life</figcaption>
-      </figure>
-      <figure>
-        <a class="cover-link" href="#full-zelda" aria-label="Show full-size The Legend of Zelda: Collector's Edition cover">
-          <img class="dvd-front" src="gallery/gc_legendofzeldacollectors_resultat.webp" alt="The Legend of Zelda: Collector's Edition cover">
-        </a>
-        <figcaption>The Legend of Zelda: Collector's Edition</figcaption>
-      </figure>
-      <figure>
-        <a class="cover-link" href="#full-paper-mario" aria-label="Show full-size Paper Mario: The Thousand-Year Door cover">
-          <img class="dvd-front" src="gallery/gc_papermariothethousandyeardoor_resultat.webp" alt="Paper Mario: The Thousand-Year Door cover">
-        </a>
-        <figcaption>Paper Mario: The Thousand-Year Door</figcaption>
-      </figure>
-      <figure>
-        <a class="cover-link" href="#full-rayman-origins" aria-label="Show full-size Rayman Origins cover">
-          <img class="dvd-front" src="gallery/wii_raymanorigins_resultat.webp" alt="Rayman Origins cover">
-        </a>
-        <figcaption>Rayman Origins</figcaption>
-      </figure>
-    </section>
+    <div id="gallery">
+      <section class="gallery-section" aria-labelledby="wii-heading">
+        <h2 id="wii-heading">Wii</h2>
+        <div class="gallery" aria-label="Wii game cover gallery">
+          <figure>
+            <a class="cover-link" href="#full-rayman-origins" aria-label="Show full-size Rayman Origins cover">
+              <img class="dvd-front" src="gallery/wii/wii_raymanorigins_resultat.webp" alt="Rayman Origins cover">
+            </a>
+            <figcaption>Rayman Origins</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gamecube-heading">
+        <h2 id="gamecube-heading">GameCube</h2>
+        <div class="gallery" aria-label="GameCube game cover gallery">
+          <figure>
+            <a class="cover-link" href="#full-animal-crossing" aria-label="Show full-size Animal Crossing cover">
+              <img class="dvd-front" src="gallery/gc/gc_animalcrossing_pal_resultat.webp" alt="Animal Crossing cover">
+            </a>
+            <figcaption>Animal Crossing</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-harvest-moon" aria-label="Show full-size Harvest Moon: A Wonderful Life cover">
+              <img class="dvd-front" src="gallery/gc/gc_harvestmoonawonderfullife_resultat.webp" alt="Harvest Moon: A Wonderful Life cover">
+            </a>
+            <figcaption>Harvest Moon: A Wonderful Life</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-zelda" aria-label="Show full-size The Legend of Zelda: Collector's Edition cover">
+              <img class="dvd-front" src="gallery/gc/gc_legendofzeldacollectors_resultat.webp" alt="The Legend of Zelda: Collector's Edition cover">
+            </a>
+            <figcaption>The Legend of Zelda: Collector's Edition</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-paper-mario" aria-label="Show full-size Paper Mario: The Thousand-Year Door cover">
+              <img class="dvd-front" src="gallery/gc/gc_papermariothethousandyeardoor_resultat.webp" alt="Paper Mario: The Thousand-Year Door cover">
+            </a>
+            <figcaption>Paper Mario: The Thousand-Year Door</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="wiiware-heading">
+        <h2 id="wiiware-heading">WiiWare</h2>
+        <div class="gallery" aria-label="WiiWare game cover gallery">
+          <figure>
+            <a class="cover-link" href="#full-phoenix-wright" aria-label="Show full-size Phoenix Wright: Ace Attorney cover">
+              <img src="gallery/wiiware/0f262629-111c-4e07-b65d-128626d08d0c.webp" alt="Phoenix Wright: Ace Attorney cover">
+            </a>
+            <figcaption>Phoenix Wright: Ace Attorney</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-homestuck-runner" aria-label="Show full-size Strong Bad's Cool Game for Attractive People cover">
+              <img src="gallery/wiiware/18d1efaf-143c-40c5-9a71-b93e6c89b06b.webp" alt="Strong Bad's Cool Game for Attractive People cover">
+            </a>
+            <figcaption>Strong Bad's Cool Game for Attractive People</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-hydroventure" aria-label="Show full-size Hydroventure cover">
+              <img src="gallery/wiiware/42644284-d593-490e-902a-ba62e6451555.webp" alt="Hydroventure cover">
+            </a>
+            <figcaption>Hydroventure</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-bejeweled-2" aria-label="Show full-size Bejeweled 2 cover">
+              <img src="gallery/wiiware/6415a1f9-d376-4b9e-92a9-5ef9d70dd2d9.webp" alt="Bejeweled 2 cover">
+            </a>
+            <figcaption>Bejeweled 2</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-fluidity" aria-label="Show full-size Fluidity cover">
+              <img src="gallery/wiiware/876be3f6-15bb-4830-964f-025ba318fec9.webp" alt="Fluidity cover">
+            </a>
+            <figcaption>Fluidity</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-cave-story" aria-label="Show full-size Cave Story cover">
+              <img src="gallery/wiiware/895c088b-7edc-4841-bd29-a7361c415be3.webp" alt="Cave Story cover">
+            </a>
+            <figcaption>Cave Story</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-lostwinds" aria-label="Show full-size LostWinds cover">
+              <img src="gallery/wiiware/c58f0af5-6a4a-4549-ae88-576f88d8fed0.webp" alt="LostWinds cover">
+            </a>
+            <figcaption>LostWinds</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-final-fantasy-iv" aria-label="Show full-size Final Fantasy IV: The After Years cover">
+              <img src="gallery/wiiware/c8a10293-5452-4ab3-a588-e4290285eed5.webp" alt="Final Fantasy IV: The After Years cover">
+            </a>
+            <figcaption>Final Fantasy IV: The After Years</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-monkey-island" aria-label="Show full-size Tales of Monkey Island: Chapter 3 cover">
+              <img src="gallery/wiiware/d9316731-66dd-45ae-8aaf-dfc44e10656a.webp" alt="Tales of Monkey Island: Chapter 3 cover">
+            </a>
+            <figcaption>Tales of Monkey Island: Chapter 3</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-world-of-goo" aria-label="Show full-size World of Goo cover">
+              <img src="gallery/wiiware/f01ae51f-28ff-4b89-82dc-173397ee3991.webp" alt="World of Goo cover">
+            </a>
+            <figcaption>World of Goo</figcaption>
+          </figure>
+          <figure>
+            <a class="cover-link" href="#full-lostwinds-winter" aria-label="Show full-size LostWinds: Winter of the Melodies cover">
+              <img src="gallery/wiiware/f9bb2759-f616-40f0-b2d1-be552f7a7caf.webp" alt="LostWinds: Winter of the Melodies cover">
+            </a>
+            <figcaption>LostWinds: Winter of the Melodies</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
   </main>
   <a class="lightbox" id="full-animal-crossing" href="#gallery" aria-label="Close full-size image: Animal Crossing">
-    <img src="gallery/gc_animalcrossing_pal_resultat.webp" alt="Animal Crossing cover">
+    <img src="gallery/gc/gc_animalcrossing_pal_resultat.webp" alt="Animal Crossing cover">
     <span class="lightbox-close" aria-hidden="true">&times;</span>
   </a>
   <a class="lightbox" id="full-harvest-moon" href="#gallery" aria-label="Close full-size image: Harvest Moon: A Wonderful Life">
-    <img src="gallery/gc_harvestmoonawonderfullife_resultat.webp" alt="Harvest Moon: A Wonderful Life cover">
+    <img src="gallery/gc/gc_harvestmoonawonderfullife_resultat.webp" alt="Harvest Moon: A Wonderful Life cover">
     <span class="lightbox-close" aria-hidden="true">&times;</span>
   </a>
   <a class="lightbox" id="full-zelda" href="#gallery" aria-label="Close full-size image: The Legend of Zelda: Collector's Edition">
-    <img src="gallery/gc_legendofzeldacollectors_resultat.webp" alt="The Legend of Zelda: Collector's Edition cover">
+    <img src="gallery/gc/gc_legendofzeldacollectors_resultat.webp" alt="The Legend of Zelda: Collector's Edition cover">
     <span class="lightbox-close" aria-hidden="true">&times;</span>
   </a>
   <a class="lightbox" id="full-paper-mario" href="#gallery" aria-label="Close full-size image: Paper Mario: The Thousand-Year Door">
-    <img src="gallery/gc_papermariothethousandyeardoor_resultat.webp" alt="Paper Mario: The Thousand-Year Door cover">
+    <img src="gallery/gc/gc_papermariothethousandyeardoor_resultat.webp" alt="Paper Mario: The Thousand-Year Door cover">
     <span class="lightbox-close" aria-hidden="true">&times;</span>
   </a>
   <a class="lightbox" id="full-rayman-origins" href="#gallery" aria-label="Close full-size image: Rayman Origins">
-    <img src="gallery/wii_raymanorigins_resultat.webp" alt="Rayman Origins cover">
+    <img src="gallery/wii/wii_raymanorigins_resultat.webp" alt="Rayman Origins cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-phoenix-wright" href="#gallery" aria-label="Close full-size image: Phoenix Wright: Ace Attorney">
+    <img src="gallery/wiiware/0f262629-111c-4e07-b65d-128626d08d0c.webp" alt="Phoenix Wright: Ace Attorney cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-homestuck-runner" href="#gallery" aria-label="Close full-size image: Strong Bad's Cool Game for Attractive People">
+    <img src="gallery/wiiware/18d1efaf-143c-40c5-9a71-b93e6c89b06b.webp" alt="Strong Bad's Cool Game for Attractive People cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-hydroventure" href="#gallery" aria-label="Close full-size image: Hydroventure">
+    <img src="gallery/wiiware/42644284-d593-490e-902a-ba62e6451555.webp" alt="Hydroventure cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-bejeweled-2" href="#gallery" aria-label="Close full-size image: Bejeweled 2">
+    <img src="gallery/wiiware/6415a1f9-d376-4b9e-92a9-5ef9d70dd2d9.webp" alt="Bejeweled 2 cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-fluidity" href="#gallery" aria-label="Close full-size image: Fluidity">
+    <img src="gallery/wiiware/876be3f6-15bb-4830-964f-025ba318fec9.webp" alt="Fluidity cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-cave-story" href="#gallery" aria-label="Close full-size image: Cave Story">
+    <img src="gallery/wiiware/895c088b-7edc-4841-bd29-a7361c415be3.webp" alt="Cave Story cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-lostwinds" href="#gallery" aria-label="Close full-size image: LostWinds">
+    <img src="gallery/wiiware/c58f0af5-6a4a-4549-ae88-576f88d8fed0.webp" alt="LostWinds cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-final-fantasy-iv" href="#gallery" aria-label="Close full-size image: Final Fantasy IV: The After Years">
+    <img src="gallery/wiiware/c8a10293-5452-4ab3-a588-e4290285eed5.webp" alt="Final Fantasy IV: The After Years cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-monkey-island" href="#gallery" aria-label="Close full-size image: Tales of Monkey Island: Chapter 3">
+    <img src="gallery/wiiware/d9316731-66dd-45ae-8aaf-dfc44e10656a.webp" alt="Tales of Monkey Island: Chapter 3 cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-world-of-goo" href="#gallery" aria-label="Close full-size image: World of Goo">
+    <img src="gallery/wiiware/f01ae51f-28ff-4b89-82dc-173397ee3991.webp" alt="World of Goo cover">
+    <span class="lightbox-close" aria-hidden="true">&times;</span>
+  </a>
+  <a class="lightbox" id="full-lostwinds-winter" href="#gallery" aria-label="Close full-size image: LostWinds: Winter of the Melodies">
+    <img src="gallery/wiiware/f9bb2759-f616-40f0-b2d1-be552f7a7caf.webp" alt="LostWinds: Winter of the Melodies cover">
     <span class="lightbox-close" aria-hidden="true">&times;</span>
   </a>
 </body>
