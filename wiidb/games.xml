@@ -2764,49 +2764,8 @@ Time passes in Animal Crossing in real-time, as the month, day, season, and time
 		<rom version="1.00" name="Harvest Moon: A Wonderful Life (Europe) (EN) (v1.00).iso" size="1459978240" crc="877aeb09" md5="9e9b1d087aef6e2993c7bbd9e7b2fcc9" sha1="d7678741a5f42db157b0ca2087ad38fb33f11c64" />
 		<case color="000000" versions="2" />
 	</game>
-	<game name="The Legend of Zelda: Twilight Princess (Europe) (EN,FR,DE,ES,IT,NL)">
-		<id>GZ2P01</id>
-		<type>GameCube</type>
-		<region>PAL</region>
-		<languages>EN,FR,DE,ES,IT,NL</languages>
-		<locale lang="EN">
-			<title>The Legend of Zelda: Twilight Princess</title>
-			<synopsis>Link, a young man raised as a wrangler in a small, rural village, is ordered by the mayor to attend the Hyrule Summit. He sets off, oblivious to the dark fate that has descended upon the kingdom. When he enters the Twilight Realm that has covered Hyrule, he transforms into a wolf and is captured. A mysterious figure named Midna helps him break free, and with the aid of her magic, they set off to free the land from the shadows. Link must explore the vast land of Hyrule and uncover the mystery behind its plunge into darkness. As he does, he'll have to enlist the aid of friendly folk, solve puzzles and battle his way through dangerous dungeons. In the Twilight Realm, he’ll have to use his wolf abilities and Midna’s magic to bring light to the land. Besides his trusty sword and shield, Link will use his bow and arrows, fight while on horseback and use a wealth of other items, both new and old.</synopsis>
-		</locale>
-		<locale lang="DE">
-			<title>The Legend of Zelda: Twilight Princess</title>
-			<synopsis />
-		</locale>
-		<locale lang="ES">
-			<title>The Legend of Zelda: Twilight Princess</title>
-			<synopsis />
-		</locale>
-		<locale lang="NL">
-			<title>The Legend of Zelda: Twilight Princess</title>
-			<synopsis />
-		</locale>
-		<locale lang="FI">
-			<title>The Legend of Zelda: Twilight Princess</title>
-			<synopsis />
-		</locale>
-		<locale lang="KO">
-			<title>젤다의 전설: 황혼의 공주</title>
-			<synopsis />
-		</locale>
-		<developer>Nintendo EAD</developer>
-		<publisher>Nintendo</publisher>
-		<date year="2006" month="12" day="15" />
-		<genre>action,adventure</genre>
-		<rating type="PEGI" value="12">
-			<descriptor>violence</descriptor>
-		</rating>
-		<wi-fi players="0" />
-		<input players="1">
-			<control type="gamecube" required="true" />
-		</input>
-		<rom version="1.00" name="The Legend of Zelda: Twilight Princess (Europe) (EN,FR,DE,ES,IT,NL) (v1.00).iso" size="1459978240" crc="61fe14da" md5="798abb94d649f7d117514578b2abfae1" sha1="2601822a488eeb86fb89db16ca8f29c2c953e1ca" />
-		<case color="000000" />
-	</game>
+	
+
 	<game name="The Legend of Zelda: Collector's Edition (Europe) (EN,FR,DE,ES,IT)">
 		<id>PZLP01</id>
 		<type>GameCube</type>
@@ -2844,6 +2803,75 @@ This disc was part of a 2003 holiday GameCube bundle and available by registrati
 		<save blocks="36" copy="true" move="true" />
 		<rom version="" name="The Legend of Zelda: Collector's Edition (Europe) (EN,FR,DE,ES,IT).iso" size="1459978240" crc="667329d4" md5="1c9fa0c8adc9584e5169d4cfb51425f3" sha1="fa16772e967ad667ebff39fb6b035ff1f80bc8e4" />
 		<case color="4b0082" />
+	</game>
+
+  <game name="The Legend of Zelda: Twilight Princess (Europe) (EN,FR,DE,ES,IT)">
+		<id>RZDP01</id>
+		<type/>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis>When an evil darkness enshrouds the land of Hyrule, a young farm boy named Link must awaken the hero – and the animal – within. When Link travels to the Twilight Realm, he transforms into a wolf and must scour the land with the help of a mysterious girl named Midna. Besides his trusty sword and shield, Link will use his bow and arrows by aiming with the Wii Remote controller, fight while on horseback and use a wealth of other items, both new and old.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>The Legend of Zelda : Twilight Princess</title>
+			<synopsis/>
+		</locale>
+		<locale lang="DE">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ES">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis/>
+		</locale>
+		<locale lang="IT">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis/>
+		</locale>
+		<locale lang="NL">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis/>
+		</locale>
+		<locale lang="PT">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis/>
+		</locale>
+		<locale lang="DK">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis/>
+		</locale>
+		<locale lang="FI">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis/>
+		</locale>
+		<locale lang="KO">
+			<title>젤다의 전설: 황혼의 공주</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ZHTW">
+			<title>薩爾達傳說 曙光公主(歐)</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ZHCN">
+			<title>塞尔达传说 黎明公主(欧)</title>
+			<synopsis/>
+		</locale>
+		<developer>Nintendo EAD</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2006" month="12" day="8"/>
+		<genre>action,adventure</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0"/>
+		<input players="1">
+			<control type="wiimote" required="true"/>
+			<control type="nunchuk" required="true"/>
+		</input>
+		<rom version="0" name="The Legend of Zelda: Twilight Princess (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="576d9391" md5="c46c133885383f96e7515c5cefd152d2" sha1="c708744c08d499962ad5760ab1b76748dea9914b"/>
+		<case versions="3"/>
 	</game>
 	<game name="New Super Mario Bros. Wii (USA) (EN,FR,ES)">
 		<id>SMNE01</id>
