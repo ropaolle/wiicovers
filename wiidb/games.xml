@@ -1474,59 +1474,7 @@ The game features a variety weapons such as crossbows (with alternative explosiv
 			<control type="keyboard" required="false" />
 		</input>
 		<rom version="0" name="Call of Duty: Black Ops (USA) (EN).iso" size="4699979776" crc="e46478bb" md5="ed5ff8d096458ef48a733959c37a51f2" sha1="04b092e069caec831ce06b1e6f2c1697ca077fa9" />
-	</game>
-	<game name="Call of Duty: Black Ops (USA) (EN)">
-		<id>SC7Z52</id>
-		<type />
-		<region>NTSC-U</region>
-		<languages>EN</languages>
-		<locale lang="EN">
-			<title>Call of Duty: Black Ops</title>
-			<synopsis>Black Ops is a first-person shooter. The player assumes the role of a foot soldier and thus has access to various firearms, of which two at a time can be carried, as well as explosives such as grenades and other equipment to fight enemies. When players are close enough to an enemy, they can perform a melee attack which ensures a one-hit-kill.
-
-A character can be positioned in one of the three stances: standing, crouching, or prone; each affecting the character's rate of movement, accuracy, and stealth. The player can directly dive prone from a standing position. The player can momentarily run faster before getting tired. When the character has taken damage, the screen glows red. Health regenerates by avoiding damage. When the character is within the blast radius of a live grenade, a marker indicates the direction of the grenade, helping the player to either flee or throw it back.
-
-The game features a variety weapons such as crossbows (with alternative explosive ammunition), Dragon's Breath rounds and ballistic knives.</synopsis>
-		</locale>
-		<locale lang="PT">
-			<title>Call of Duty: Black Ops</title>
-			<synopsis />
-		</locale>
-		<locale lang="KO">
-			<title>콜 오브 듀티: 블랙 옵스</title>
-			<synopsis />
-		</locale>
-		<locale lang="ZHTW">
-			<title>決勝時刻 黑色行動(英)</title>
-			<synopsis />
-		</locale>
-		<locale lang="ZHCN">
-			<title>使命召唤 黑色行动(英)</title>
-			<synopsis />
-		</locale>
-		<developer>Treyarch</developer>
-		<publisher>Activision</publisher>
-		<date year="2010" month="11" day="9" />
-		<genre>action,first-person shooter</genre>
-		<rating type="ESRB" value="M">
-			<descriptor>violence</descriptor>
-			<descriptor>language</descriptor>
-		</rating>
-		<wi-fi players="10">
-			<feature>online</feature>
-			<feature>download</feature>
-			<feature>score</feature>
-		</wi-fi>
-		<input players="1">
-			<control type="wiimote" required="true" />
-			<control type="nunchuk" required="true" />
-			<control type="classiccontroller" required="false" />
-			<control type="zapper" required="false" />
-			<control type="microphone" required="false" />
-			<control type="keyboard" required="false" />
-		</input>
-		<rom version="0" name="Call of Duty: Black Ops (USA) (EN).iso" size="4699979776" crc="448a4725" md5="861fab38cefe293cae1bc4044720e9a2" sha1="7ddf0231b56a96d0c5d30d9b29b4236d83980f46" />
-	</game>
+	</game>	
 	<game name="de Blob 2 (Europe) (EN,FR,DE,ES,IT,NL)">
 		<id>SDBP78</id>
 		<type />
@@ -2711,33 +2659,6 @@ Time passes in Animal Crossing in real-time, as the month, day, season, and time
 		</input>
 		<rom version="" name="Animal Crossing (Europe) (EN,FR,DE,ES,IT).iso" size="1459978240" crc="37b56050" md5="c5a4d1535655ddbc84a95c305fecda55" sha1="e5358089343299de67cbc87d8868dfe07baac44f" />
 		<case color="000000" versions="2" />
-	</game>
-	<game name="Pinball Hall of Fame: The Gottlieb Collection (USA) (EN)">
-		<id>GHFE4Z</id>
-		<type>GameCube</type>
-		<region>NTSC-U</region>
-		<languages>EN</languages>
-		<locale lang="EN">
-			<title>Pinball Hall of Fame: The Gottlieb Collection</title>
-			<synopsis>Pinball Hall of Fame features more than eight pinball tables from the '60s through the '90s. The game features realistic physics, detailed graphics, and sounds captured directly from the actual tables. A tutorial fly-through of each table helps you plan your strategy and make every shot count. Compete for the high score alone or against three of your friends. With enough play, you'll learn fun facts about each table and even unlock a bonus table.</synopsis>
-		</locale>
-		<locale lang="KO">
-			<title>핀볼 명예의 전당: 고틀리프 컬렉션</title>
-			<synopsis />
-		</locale>
-		<developer>FarSight Studios</developer>
-		<publisher>Crave Entertainment</publisher>
-		<date year="2005" month="3" day="20" />
-		<genre>pinball</genre>
-		<rating type="ESRB" value="E">
-			<descriptor>mild suggestive themes</descriptor>
-		</rating>
-		<wi-fi players="0" />
-		<input players="1">
-			<control type="gamecube" required="true" />
-		</input>
-		<rom version="1.00" name="Pinball Hall of Fame: The Gottlieb Collection (USA) (EN) (v1.00).iso" size="1459978240" crc="aa588203" md5="5dbd5ef2b1c70dfae4bb82055ee83200" sha1="b9d482889c6e517fc6e1a4ef5fac357743707cdb" />
-		<case color="000000" />
 	</game>
 	<game name="Harvest Moon: A Wonderful Life (Europe) (EN)">
 		<id>GYWPE9</id>
