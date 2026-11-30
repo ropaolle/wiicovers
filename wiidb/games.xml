@@ -1,0 +1,2956 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="wiitdb.xsd">
+	<WiiTDB version="20261130130459" filter="EN_wiiware_gamecube" games="50" />
+	<game name="Fragile Dreams: Farewell Ruins of the Moon (Europe) (EN,FR,DE)">
+		<id>R2GP99</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE</languages>
+		<locale lang="EN">
+			<title>Fragile Dreams: Farewell Ruins of the Moon</title>
+			<synopsis>FRAGILE DREAMS: FAREWELL RUINS OF THE MOON finds protagonist Seto exploring an eerie and abandoned world, seemingly populated only by haunting ghosts and demons. As this lonely and lost soul, players encounter memorable characters, and discover the back story behind scavenged items that provide insight into the population’s last days before a devastating apocalypse. Amidst this strangely beautiful atmosphere, players utilize the Wii Remote as a flashlight to illuminate Seto’s surroundings, solve puzzles and interact with the bleak, devastated environment, set to a moving, emotional soundtrack</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Fragile Dreams ~ Farewell Ruins of the Moon~</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Fragile Dreams: Farewell Ruins of the Moon</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Fragile Dreams: Farewell Ruins of the Moon</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Fragile Dreams: Farewell Ruins of the Moon</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Fragile Dreams: Farewell Ruins of the Moon</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Fragile Dreams: Farewell Ruins of the Moon</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Fragile Dreams: Farewell Ruins of the Moon</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>프라질 드림즈: 달의 폐허 유적</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>廢墟迷宮 再見月的廢墟(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>废墟迷宫 再见月的废墟(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>tri-Crescendo</developer>
+		<publisher>Rising Star</publisher>
+		<date year="2010" month="3" day="19" />
+		<genre>action,role-playing</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>fear</descriptor>
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="0" name="Fragile Dreams: Farewell Ruins of the Moon (Europe) (EN,FR,DE).iso" size="4699979776" crc="10363d54" md5="6384605047ac168d8db61722fce34f1e" sha1="78d86a2cd74ce7482f3f059c56e0b5b90c125334" />
+		<rom version="1.0b" name="Fragile Dreams: Farewell Ruins of the Moon (Europe) (EN,FR,DE) (v1.0b).iso" size="4699979776" crc="10363d54" md5="6384605047ac168d8db61722fce34f1e" sha1="78d86a2cd74ce7482f3f059c56e0b5b90c125334" />
+	</game>
+	<game name="Metroid Prime Trilogy (Europe) (EN,FR,DE,ES,IT)">
+		<id>R3MP01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Metroid Prime Trilogy</title>
+			<synopsis>Metroid Prime 3: Corruption set a new standard for first-person motion controls in video games. Now it's bringing those controls to the rest of the celebrated series, allowing players to experience the entire Metroid Prime story arc with the peerless precision of the Wii Remote. Nintendo announces Metroid Prime Trilogy, a new premium three-game collection for the Wii console that bundles all three landmark Metroid Prime games onto one disc and revamps the first two installments with intuitive Wii Remote controls, wide-screen presentation and other enhancements. Each game maintains its original storyline and settings, but now Metroid Prime and Metroid Prime 2: Echoes lets you use your Wii Remote to aim with precision as heroine Samus Aran. Based on the breakthrough control system that debuted in Metroid Prime 3: Corruption, these new Wii controls bring an entirely new level of immersion and freedom to these milestone games.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Metroid Prime Trilogy</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Metroid Prime: Trilogy</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Metroid Prime: Trilogy</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Metroid Prime: Trilogy</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Metroid Prime: Trilogy</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Metroid Prime Trilogy</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Metroid Prime: Trilogy</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>메트로이드 프라임 트릴로지</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>密特羅德究極三部曲(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>密特罗德究极三部曲(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Retro Studios</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2009" month="9" day="4" />
+		<genre>action,adventure,shooter,first-person shooter,compilation</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="0" name="Metroid Prime Trilogy (Europe) (EN,FR,DE,ES,IT).iso" size="8511160320" crc="7506b685" md5="735c0d0c16177e3294f5e0faf7a69571" sha1="0c80815eedca8f597f01d5a380489766c56acf88" />
+	</game>
+	<game name="Phantom Brave: We Meet Again (USA) (EN)">
+		<id>R46ENS</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Phantom Brave: We Meet Again</title>
+			<synopsis>Released in 2004 Phantom Brave revolutionized the strategy RPG genre with its unique free roaming battle fields and a unit summoning system called "CONFINE". Now Phantom Brave returns to a new console with added features and extra chapter stories. Everything from the original game will be carried over, so gamers who haven't played Phantom Brave can fully enjoy this title. The Story: A world of vast seas and small island continents, Ivoire existed in peace and harmony. Ancient mystic forces with forgotten powers now threaten the existence of man kind. Islands, once flourishing with life, now lie as empty waste lands. Remaining decadent cities are corrupted by unnatural events and violence. The shadow of darkness is slowly, but surely, engulfing the world of Ivoir. In the year of 921, in a world called Ivoire, lives Marona, a 13 year old orphaned girl with a special ability to communicate with phantoms. Her ability brings resentment from others, but cheerful and optimistic Marona is not bothered. Marona believes in her parents' teachings that people will one day come to like her as long as she stays compassionate and kind. Now Marona travels throughout Ivoire with her guardian, Ash the Phantom, to resolve disputes around the world.
+
+Game includes Phantom Brave: We Meet Again Digital art Disc CD-Rom for Windows/Macintosh.
+
+</synopsis>
+		</locale>
+		<locale lang="DE">
+			<title>Phantom Brave: We Meet Again</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Phantom Brave: We Meet Again</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>팬텀 브레이브: 재회</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>通靈戰士Wii(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>灵武战记Wii(美)</title>
+			<synopsis />
+		</locale>
+		<developer>Nippon Ichi Software</developer>
+		<publisher>NIS America Inc.</publisher>
+		<date year="2009" month="8" day="11" />
+		<genre>role-playing</genre>
+		<rating type="ESRB" value="T">
+			<descriptor>blood</descriptor>
+			<descriptor>fantasy violence</descriptor>
+			<descriptor>mild language</descriptor>
+			<descriptor>mild suggestive themes</descriptor>
+			<descriptor>use of alcohol</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+			<control type="gamecube" required="false" />
+		</input>
+		<save blocks="3" copy="true" move="true" />
+		<rom version="0" name="Phantom Brave: We Meet Again (USA) (EN).iso" size="4699979776" crc="d63815f8" md5="8d4166825fd86391b843152723a60860" sha1="f184cd5e051fcb7caa45ef476f4ad78e0739cf57" />
+		<case versions="2" />
+	</game>
+	<game name="Final Fantasy Fables: Chocobo's Dungeon (Europe) (EN,FR)">
+		<id>R7FPGD</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR</languages>
+		<locale lang="EN">
+			<title>Final Fantasy Fables: Chocobo's Dungeon</title>
+			<synopsis>In the town of Lostime, memories are fluttering away with every toll of the local clock tower’s bell. If things go on like this, the residents won’t know their beaks from their bills! But who’s got the pluck to peck up their missing memories, and save them from a fate worse than forgetfulness? Chocobo, that’s who! With cute characters, great graphics and user-friendly controls, Chocobo’s Dungeon is fully-fledged FINAL FANTASY® fun for all the family! 
+
+Chocobo Dungeon for the Nintendo Wii Features:
+
+User-friendly gameplay and controls get you into the game straight away 
+Charming storyline and characters that are suitable for all 
+As in other FINAL FANTASY titles, customise your character from a range of different jobs, each of which have unique special abilities and outfits to try out! 
+Awe-inspiring summon beasts from FINAL FANTASY titles also make their appearances and can defeat enemies with amazing special attacks! 
+Enjoy the fun-packed Pop-Up Duel card battle game with a friend over Nintendo Wi-Fi Connection! 
+</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Final Fantasy Fables : Chocobo's Dungeon</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Final Fantasy Fables: Chocobo's Dungeon</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Final Fantasy Fables: Chocobo's Dungeon</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Final Fantasy Fables: Chocobo's Dungeon</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>파이날 판타지 우화집: 초코보의 던전</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>陸行鳥之不可思議迷宮 忘卻時間的迷宮(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>最终幻想陆行鸟 忘却时间的迷宫(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>h.a.n.d.</developer>
+		<publisher>Square-Enix</publisher>
+		<date year="2008" month="11" day="7" />
+		<genre>role-playing</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+			<descriptor>online</descriptor>
+		</rating>
+		<wi-fi players="2">
+			<feature>online</feature>
+			<feature>wiimmfi</feature>
+		</wi-fi>
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="0" name="Final Fantasy Fables: Chocobo's Dungeon (Europe) (EN,FR).iso" size="4699979776" crc="8cf76806" md5="6e70e7147edc4cba8afd391dc6577e30" sha1="c4b485bec664a8a9b0c32c0ca552328e352be521" />
+	</game>
+	<game name="Super Paper Mario (USA) (EN)">
+		<id>R8PE01</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Super Paper Mario</title>
+			<synopsis>The newest chapter of the Paper Mario story isn’t just out of this world…it’s out of this dimension! What at first glance appears to be a 2-D sidescroller ripped straight from the stylized pages of the Paper Mario universe soon turns into a hilarious dimension-shifting platformer possible only on Wii! 2-D...AND 3-D! Run through vibrant 2-D worlds, stomping on enemies and breaking blocks....then, with the press of a button, flip into 3-D! In the 3rd dimension, you'll find hidden paths, battle foes, and uncover secrets as you explore the previously invisible depth of the 2-D landscapes! Unique Wii controls! Hold the Wii Remote sideways and control the game in classic Super Mario Bros. style! You can shake the Wii Remote to pull off stylish moves and break out of frigid ice and even point directly at the screen to get helpful hints from your sidekick. Not only that, but you'll also play as Peach and Bowser, both with their own sets of essential skills. Hilarious adventure! When a mysterious villain kidnaps Peach and Bowser and forces them to get married, their union creates a rift of dark energy that threatens to tear the universe apart! Hilarious characters, laugh-out-loud plot twists, and unforgettable dimensions await as Mario makes his way through eight worlds, each more memorable than the last!</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Super Paper Mario</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Super Paper Mario</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Super Paper Mario</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Super Paper Mario</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Super Paper Mario</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Super Paper Mario</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>슈퍼 페이퍼 마리오</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>超級紙片瑪利歐(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>超级纸片马里奥(美)</title>
+			<synopsis />
+		</locale>
+		<developer>Intelligent Systems</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2007" month="4" day="9" />
+		<genre>role-playing</genre>
+		<rating type="ESRB" value="E">
+			<descriptor>comic mischief</descriptor>
+			<descriptor>mild cartoon violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="0" name="Super Paper Mario (USA) (EN).iso" size="4699979776" crc="ebdcbdae" md5="fe441d77d5cb9a7f01de954e84e6ca49" sha1="441c05ddd378ced5ef3b0f610a20f9a499f75ab0" />
+		<rom version="2" name="Super Paper Mario (USA) (EN) (v2).iso" size="4699979776" crc="69f55eed" md5="89976060c338b096277b134aa15cc210" sha1="37a3c98f3da7aede9e5c98c9bcd68091826c245b" />
+		<rom version="1" name="Super Paper Mario (USA) (EN) (v1).iso" size="4699979776" crc="f9722a6b" md5="9b2a900b69826111ff5803b86965f038" sha1="e3e633710087d36c0ae420e808fe6b17ed3f1dd7" />
+		<case versions="3" />
+	</game>
+	<game name="Klonoa (Europe) (EN,FR,DE,ES,IT)">
+		<id>R96PAF</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Klonoa</title>
+			<synopsis>Help Klonoa save Phantomile, a land formed by the dreams of its inhabitants, and recently besieged by an unknown evil. Klonoa's breathtaking journey takes him through a series of increasingly difficult stages across multiple kingdoms as he strives to save his friends and homeland. Throughout his quest, Klonoa is aided by his friend Hewpoe, a benevolent spirit who resides in the ring from which Klonoa is able to fire his Wind Bullet. The Wind Bullet gives Klonoa the ability to grab and inflate his enemies and use them to his advantage.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Klonoa</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Klonoa</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Klonoa</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Klonoa</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Klonoa</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Klonoa</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Klonoa</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>바람의 크로노아 Door to Phantomile</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>風之少年通往幻夢界之門(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>风之克罗诺亚 幻影之门(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>PAON Corporation</developer>
+		<publisher>Namco Bandai</publisher>
+		<date year="2009" month="5" day="22" />
+		<genre>action,platformer</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="false" />
+			<control type="classiccontroller" required="false" />
+			<control type="gamecube" required="false" />
+		</input>
+		<rom version="" name="Klonoa (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="5258a666" md5="82eb5ad197217f9830496bd4f4b35863" sha1="def988727ce83c30b251fa9b7079a6cbf425b3c8" />
+	</game>
+	<game name="Dragon Quest Swords: The Masked Queen and the Tower of Mirrors (Europe) (EN,FR,DE,ES,IT)">
+		<id>RDQPGD</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Dragon Quest Swords: The Masked Queen and the Tower of Mirrors</title>
+			<synopsis>Developed from the ground up to take advantage of the Nintendo Wii and its motion-sensing technology, DRAGON QUEST SWORDS: The Masked Queen and the Tower of Mirrors is set to slice its way onto Nintendo’s next-generation platform. Use the Wii Remote™ to slash, parry and blast your way through a land filled with trademark DRAGON QUEST foes! Developed with both long-time fans and casual players in mind, DRAGON QUEST SWORDS: The Masked Queen and the Tower of Mirrors is poised to take video gaming to an entirely new level of fun and interaction.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Dragon Quest Swords : la Reine masquée et la Tour des miroirs</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Dragon Quest Swords: Die maskierte Königin und der Spiegelturm</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Dragon Quest Swords: La Reina Enmascarada y la Torre de los Espejos</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Dragon Quest Swords: La Regina Mascherata e la Torre degli Specchi</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>DRAGON QUEST SWORDS: The Masked Queen and the Tower of Mirrors</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>드래곤 퀘스트 소드: 가면의 여왕과 거울의 탑</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>勇者鬥惡龍 神劍 假面女王與鏡之塔(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>勇者斗恶龙 假面女王(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Genius Sonority</developer>
+		<publisher>Square-Enix</publisher>
+		<date year="2008" month="5" day="9" />
+		<genre>action,role-playing</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>language</descriptor>
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="0" name="Dragon Quest Swords: The Masked Queen and the Tower of Mirrors (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="65beaf9f" md5="14d1b0f2f4cd2acdb682f44f57fee118" sha1="a6de84a36b7694c2304c9be831d5cb373bbd6477" />
+	</game>
+	<game name="Fire Emblem: Radiant Dawn (USA) (EN)">
+		<id>RFEE01</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Fire Emblem: Radiant Dawn</title>
+			<synopsis>Three years have passed since the great war that ended in the death of Mad King Ashnard. His country of Daein suffers under the rule of the war's victors. Now, a small band of freedom fighters struggle to end the long, dark night of Daein's oppression. Micaiah, Sothe and a host of others – the infamous "Dawn Brigade" – rally under the banner of Daein's long-lost prince to bring a new day to this ravaged land.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Fire Emblem: Radiant Dawn</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Fire Emblem: Radiant Dawn</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Fire Emblem: Radiant Dawn</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Fire Emblem: Radiant Dawn</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Fire Emblem: Radiant Dawn</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Fire Emblem: Radiant Dawn</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>파이어 엠블렘: 새벽의 여신</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>聖火降魔錄 曉之女神(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>火炎纹章 晓之女神(美)</title>
+			<synopsis />
+		</locale>
+		<developer>Intelligent Systems</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2007" month="11" day="5" />
+		<genre>role-playing,strategy rpg</genre>
+		<rating type="ESRB" value="E10+">
+			<descriptor>fantasy violence</descriptor>
+			<descriptor>mild language</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="false" />
+			<control type="classiccontroller" required="false" />
+			<control type="gamecube" required="false" />
+		</input>
+		<rom version="0" name="Fire Emblem: Radiant Dawn (USA) (EN).iso" size="4699979776" crc="5843dd9b" md5="f23bc9391f2e5075d05bd08dd50cdf0e" sha1="7b8f509ee847b906a4a7eea97a6d67f832964ce4" />
+		<rom version="1" name="Fire Emblem: Radiant Dawn (USA) (EN) (v1).iso" size="4699979776" crc="ce7e4abc" md5="0729f9c46e1b9820152362aec9f24a83" sha1="1b75077919326bbd4396fb59961b17da599eea07" />
+		<case versions="2" />
+	</game>
+	<game name="Kirby's Epic Yarn (Europe) (EN,FR,DE,ES,IT)">
+		<id>RK5P01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Kirby's Epic Yarn</title>
+			<synopsis>Kirby's Epic Yarn is a 2D platformer for Wii that blends classic Kirby gameplay with new abilities, functionality and more. Kirby's first console platform game since the Nintendo 64 days, Kirby's Epic Yarn introduces an amazing new look based on animated yarn and a world of cloth and textiles. The creative approach is woven directly into the gameplay and allows the ever-morphing Kirby to take on a variety of new forms. It's a one-of-a-kind platformer that lets players explore high and low for hidden objects, experience fun adventure and even join with a second player in a co-op play mode.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Kirby au Fil de l'Aventure</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Kirby und das magische Garn</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Kirby's Epic Yarn</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Kirby e la stoffa dell'eroe</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Kirby's Epic Yarn</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Kirby's Epic Yarn</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Kirby´s Epic Yarn</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>털실 커비 이야기</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>星之卡比 毛線傳說(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>星之卡比 毛线传说(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Good-Feel Inc. / HAL Laboratory</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2011" month="2" day="25" />
+		<genre>action,adventure,platformer,hidden object</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0">
+			<feature>messageboard</feature>
+		</wi-fi>
+		<input players="2">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="0" name="Kirby's Epic Yarn (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="88e2f649" md5="8aeef7bc4b90bf45209a8f88fbdf9465" sha1="547aa7ca4d045594237154814786306f7645551f" />
+	</game>
+	<game name="LEGO Star Wars: The Complete Saga (Europe) (EN,FR,DE,ES,IT,DK)">
+		<id>RLGP64</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,DK</languages>
+		<locale lang="EN">
+			<title>LEGO Star Wars: The Complete Saga</title>
+			<synopsis>LEGO Star Wars: The Complete Saga brings the whole family together to play, for the first time ever, through all six Star Wars movies in one videogame. Developer Traveller's Tales adds new levels, new characters and new features to this tongue-in-cheek take on the Star Wars galaxy, as well as enhanced graphics and other unique functionalities serving the strengths of all next-generation consoles. From the Trade Federation's piece offering with Obi-Wan Kenobi and Qui-Gon Jinn to the space battle above Endor, The Complete Saga is everything you experienced in both LEGO Star Wars games and more.
+
+Product Description:
+
+Play through all six Star Wars movies in this mash-up of Lego Star Wars I &amp; II.
+
+    * Families can commemorate the 30th anniversary of Star Wars by playing through the events of all six Star Wars movies in one videogame for the first time ever, complete with LEGO building action and minifigure humor.
+    * Solve puzzles that encourage creative thinking through the use of teamwork and unique building situations only possible in a LEGO galaxy far, far away.
+    * Adds new levels, new characters and new features to the fun, creativity and tongue-in-cheek humor that made LEGO Star Wars: The Video Game and LEGO Star Wars II: The Original Trilogy such huge hits.
+    * New levels, such as Episode II`s never-before-played high-speed pursuit of bounty hunter Zam Wessell, further complete the entire Star Wars story.
+    * New playable characters like Watto, Zam Wessell, Boss Nass and more bring the total count to over 160.
+    * The upgraded Character Customizer includes all Prequel Trilogy characters for the first time, while also expanding its customization options well beyond those in LEGO Star Wars II, for millions more possibilities. Create cross-Trilogy mash-up characters like Han Windu and Lando Amidala.
+    * New game features include enhanced Force powers, new power-ups, and a new Challenge Mode.
+    * Levels from the original LEGO Star Wars are revamped to meet the gameplay evolutions of LEGO Star Wars II.
+    * For the first time, every Prequel Trilogy character-even those without the Force-can build, as well as jump into and out of the vehicles they create.
+    * Redesigned "Mos Espa Podrace" and "Gunship Cavalry" levels now encourage the open vehicle gameplay of LEGO Star Wars II.
+    * New bonus levels and 10 additional Bounty Hunter Missions offer new challenges in the Prequel Trilogy.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>LEGO Star Wars : La Saga Complète</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>LEGO Star Wars: Die komplette Saga</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>LEGO Star Wars: The Complete Saga</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>LEGO Star Wars: La Saga Completa</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>LEGO Star Wars: The Complete Saga</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>LEGO Star Wars : The Complete Saga</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>레고 스타 워즈: 컴플리트 사가</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>樂高星際大戰 武林大會(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>乐高星球大战 完整的传奇(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Traveller's Tales</developer>
+		<publisher>LucasArts Entertainment</publisher>
+		<date year="2007" month="11" day="9" />
+		<genre>action</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0" />
+		<input players="2">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="0" name="LEGO Star Wars: The Complete Saga (Europe) (EN,FR,DE,ES,IT,DK).iso" size="4699979776" crc="a9aa9858" md5="1e8b4d81c119628f22fa7bd70767b74d" sha1="10f4bc81b7c262abe8c9020d7ef62e66e1a8cb6d" />
+		<rom version="1" name="LEGO Star Wars: The Complete Saga (Europe) (EN,FR,DE,ES,IT,DK) (v1).iso" size="4699979776" crc="80d08b33" md5="b406a208599999c3b147cf47f42efb43" sha1="a14a3f653d6d50c3e1053479b1918b6cc20c6ef3" />
+		<case versions="2" />
+	</game>
+	<game name="Super Mario Galaxy (Europe) (EN,FR,DE,ES,IT)">
+		<id>RMGP01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Super Mario Galaxy</title>
+			<synopsis>Every hundred years a comet passes over the Mushroom Kingdom and rains down stars and stardust, and as Princess Peach and the citizens of the kingdom are celebrating the centennial event, Bowser and his legions attack by launching asteroids at the Mushroom Kingdom and crystallizing the Toads! Knowing that Bowser is after Princess Peach, Mario runs to save her. Things go awry as Bowser summons a massive spaceship, abducts Peach's entire castle and hits Mario with a massive magical attack. The next thing he knows, he finds himself on a mysterious moon high above the Mushroom Kingdom! Navigate Mario through a bevy of exciting new worlds and the depths of space, with all new enemies, power-ups and attack skills, as he collects the Stars needed to save Princess Peach!</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Super Mario Galaxy</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Super Mario Galaxy</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Super Mario Galaxy</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Super Mario Galaxy</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Super Mario Galaxy</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Super Mario Galaxy</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Super Mario Galaxy</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>슈퍼 마리오 갤럭시</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>超級瑪利歐銀河(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>超级马里奥银河(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Nintendo EAD Tokyo</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2007" month="11" day="16" />
+		<genre>action,adventure,platformer,3d platformer</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0">
+			<feature>messageboard</feature>
+		</wi-fi>
+		<input players="2">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="mii" required="false" />
+		</input>
+		<rom version="0" name="Super Mario Galaxy (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="0aeffd47" md5="a8c962d1922f7521dc4b07348e4e8a51" sha1="4ad985eb39b6f60be00a44c3a41bc3ed31b083c2" />
+		<case versions="3" />
+	</game>
+	<game name="Monster Hunter Tri (Europe) (EN,FR,DE,ES,IT)">
+		<id>RMHP08</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Monster Hunter Tri</title>
+			<synopsis>Hunt majestic monsters together in an immense, beautiful world.
+
+Monster Hunter is set in a massive, sublime land where humans and monsters co-exist. You play the role of an up-and-coming hunter, who must accomplish various quests to achieve glory and help the residents of their village survive.
+
+Hunters will track monsters, set traps, and either capture or slay a variety of majestic monsters. When a monster is slain, the hunter can carve off their horns, scales and bones, which can be used to create a huge variety of weapons and armor. These items can be bought or crafted by giving the village blacksmith materials and a fee.
+
+Using Wii to its fullest, showcasing beautiful graphics and a dynamic ecosystem, Monster Hunter Tri allows for unparalleled co-op gameplay, both on and offline. Hunt with up to four players online or two players offline in arena mode. Also, in Arena mode, you’ll have the ability to save your character’s information to the Wii Remote directly so you’re always ready to play at a friend’s house!
+
+Do you have the courage to hunt the monsters that roam your world? It won’t be easy – the monsters are strong and numerous. Yet by hunting together with friends, or braving it solo with your ChaCha Fighting Companions, there is no monster that cannot be defeated. Sharpen your favorite weapon and invite your friends, hunting season is about to begin...</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Monster Hunter Tri</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Monster Hunter Tri</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Monster Hunter Tri</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Monster Hunter Tri</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Monster Hunter Tri</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Monster Hunter Tri</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Monster Hunter Tri</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>몬스터 헌터 3</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>魔物獵人3[WiFi](美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>怪物猎人3[WiFi](美)</title>
+			<synopsis />
+		</locale>
+		<developer>Capcom Production Studio 1</developer>
+		<publisher>Capcom</publisher>
+		<date year="2010" month="4" day="23" />
+		<genre>action,role-playing</genre>
+		<rating type="PEGI" value="16">
+			<descriptor>violence</descriptor>
+			<descriptor>online</descriptor>
+		</rating>
+		<wi-fi players="4">
+			<feature>online</feature>
+		</wi-fi>
+		<input players="2">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+			<control type="wiispeak" required="false" />
+			<control type="keyboard" required="false" />
+		</input>
+		<rom version="0" name="Monster Hunter Tri (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="e6a54872" md5="b4b777ced147aecb45d4c87ac9ac4b4c" sha1="66525f8181284e85abc2229a1c5b6273214024c0" />
+		<rom version="1.00" name="Monster Hunter Tri (Europe) (EN,FR,DE,ES,IT) (v1.00).iso" size="4699979776" crc="e6a54872" md5="b4b777ced147aecb45d4c87ac9ac4b4c" sha1="66525f8181284e85abc2229a1c5b6273214024c0" />
+		<case versions="2" />
+	</game>
+	<game name="Another Code: R - A Journey into Lost Memories (Europe) (EN,FR,DE,ES,IT)">
+		<id>RNOP01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Another Code: R - A Journey into Lost Memories</title>
+			<synopsis>Another Code R is a graphic adventure game. It is the sequel to Another Code: Two Memories
+
+Set two years after the events of the previous game, a now 16-year-old Ashley is invited by her father to visit the camp ground of Juliet Lake. As the story progresses, Ashley attempts to find the truth about her mother's death.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Another Code: R - Les portes de la mémoire</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Another Code: R - Die Suche nach der verborgenen Erinnerung</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Another Code: R - Más allá de la memoria</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Another Code: R - Viaggio al confine della memoria</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Another Code: R - A Journey Into Lost Memories</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Another Code: R - A Journey into Lost Memories</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Another Code: R - A Journey into Lost Memories</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>또다른 코드: R - 잊어버린 기억 여행</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>異色代碼 R 記憶之門(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>异色代码 R 记忆之门(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Cing</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2009" month="6" day="26" />
+		<genre>adventure,health,puzzle</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="0" name="Another Code: R - A Journey into Lost Memories (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="0b4a7487" md5="4e0b7bcc43c130fe85e452537e258213" sha1="46b213063933ecfc83746049e20c90f4408e4411" />
+	</game>
+	<game name="Arc Rise Fantasia (USA) (EN)">
+		<id>RPJE7U</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Arc Rise Fantasia</title>
+			<synopsis>From Image Epoch, the team that created the strategy RPG Luminous Arc, comesan epic RPG exclusively developed for the Wii. Arc Rise Fantasia is a product of old and new, combining gorgeous graphics with modern gameplay while bringing classic Japanese high fantasy role-playing action involving airships and dragons, exclusively to the platform.
+Players will jump into the shoes of L'Arc, a calm and composed mercenary, who sets out to defend the Meridian Empire from an impending invasion of ferocious creatures. After assembling a party of friends, each with a unique set of abilities, players will embark on a perilous journey across an overworld filled with deadly enemies and treacherous dungeons. While strategically queuing up attacks, players can summon mystical creatures and work with their party members to execute massive attacks.</synopsis>
+		</locale>
+		<locale lang="DE">
+			<title>Arc Rise Fantasia</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Arc Rise Fantasia</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>아크 라이즈 판타지아</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>弧光幻想曲(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>弧光幻想曲(美)</title>
+			<synopsis />
+		</locale>
+		<developer>Image Epoch</developer>
+		<publisher>Ignition Entertainment</publisher>
+		<date year="2010" month="7" day="20" />
+		<genre>role-playing</genre>
+		<rating type="ESRB" value="T">
+			<descriptor>fantasy violence</descriptor>
+			<descriptor>simulated gambling</descriptor>
+			<descriptor>mild suggestive themes</descriptor>
+			<descriptor>drug reference</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="false" />
+			<control type="classiccontroller" required="false" />
+			<control type="gamecube" required="false" />
+		</input>
+		<save blocks="4" copy="true" move="true" />
+		<rom version="0" name="Arc Rise Fantasia (USA) (EN).iso" size="4699979776" crc="7c461f3d" md5="d70eab544ac48ccd22a36457a4fa12d6" sha1="71d1ce8a2e02566dfc416349a50fbe93f4beb23d" />
+	</game>
+	<game name="Opoona (Europe) (EN,FR,DE)">
+		<id>RPOPC8</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE</languages>
+		<locale lang="EN">
+			<title>Opoona</title>
+			<synopsis>While on an interplanetary family vacation, the young boy Opoona crash lands on Planet Landroll after his spaceship is involved in a mysterious accident. Separated from his family, Opoona is forced to live alone. On the planet, Opoona must find a job, search for his siblings, and defend himself and the people of Landroll against creatures known as the Dark Rogues. Luckily for Opoona, he is the descendant of a long line of warriors known as the Cosmo Guards. Thus, Opoona’s adventure begins as he struggles to establish a new life and reunite his family.
+
+The game’s action-oriented battle system lets players use powerful “Energy Bonbons” against their enemies. Using just the Nunchuk, players can manipulate an Energy Bonbon’s trajectory in a number of different ways. All of Opoona’s commands are also controlled by the Nunchuk, to allow a complete “single-hand control” of the game.
+
+Opoona is not just about battling; it is a “Lifestyle RPG.” As Opoona, players must adapt to a new environment, meet new people, and contribute to society through work, all while becoming aware of the precious world and people around him. As the game progresses, Opoona will develop relationships and uncover a broader range of activities including new jobs and clues to new adventures.</synopsis>
+		</locale>
+		<locale lang="DE">
+			<title>Opoona</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Opoona</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Opoona</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>오푸나</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>歐普納大冒險(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>欧波娜大冒险(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Artepiazza</developer>
+		<publisher>Koei</publisher>
+		<date year="2008" month="9" day="12" />
+		<genre>role-playing</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="0" name="Opoona (Europe) (EN,FR,DE).iso" size="4699979776" crc="6fc5df2a" md5="1edb8f320a8c1944772df21980d96bc1" sha1="3b21fa54e7e2f223ef2c070e0a49bde94d147832" />
+	</game>
+	<game name="Pinball Hall of Fame: The Gottlieb Collection (USA) (EN)">
+		<id>RQSE4Z</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Pinball Hall of Fame: The Gottlieb Collection</title>
+			<synopsis>Travel back in time for vintage fun with some of yesterday's best pinball tables merged with today's technology. Pinball Hall of Fame: The Gottlieb Collection lets you play on eleven Gottlieb classic tables spanning the glorious history of pinball, including "Central Park" (1966) and "Ace High" (1957). Utilize the Wiimote to bump and manipulate the table, but be careful—bump too hard and you'll tilt it!</synopsis>
+		</locale>
+		<locale lang="ES">
+			<title>Pinball Hall of Fame: The Gottlieb Collection</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>핀볼 명예의 전당: 고틀리프 컬렉션</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>彈珠臺名人堂 威廉收藏版(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>弹珠台名人堂 威廉收藏版(美)</title>
+			<synopsis />
+		</locale>
+		<developer>FarSight Studios</developer>
+		<publisher>Crave Entertainment</publisher>
+		<date year="2010" month="1" day="19" />
+		<genre>pinball</genre>
+		<rating type="ESRB" value="E">
+			<descriptor>mild suggestive themes</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="4">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="0" name="Pinball Hall of Fame: The Gottlieb Collection (USA) (EN).iso" size="4699979776" crc="42ebf854" md5="d53fad01d05c88515e087d6d06aec151" sha1="71b2a1d5632c78a13545195fad36679247dbe7cc" />
+	</game>
+	<game name="Rayman Raving Rabbids (Europe) (EN,FR,DE,ES,IT,NL)">
+		<id>RRBP41</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,NL</languages>
+		<locale lang="EN">
+			<title>Rayman Raving Rabbids</title>
+			<synopsis>Rayman Raving Rabbids marks the return of the iconic video-game hero, Rayman, in his funniest and zaniest adventure ever. When the world of Rayman is threatened by a devastating invasion of crazed, out-of-control bunnies Rayman must rise up against his furry foes to foil their wicked plans. Utilizing an array of amazing new abilities, and with the help of magical creatures, Rayman must break out all the moves to save his world from these delirious bunnies and their hare-raising antics.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Rayman Contre les Lapins Crétins</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Rayman Raving Rabbids</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Rayman Raving Rabbids</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Rayman® Raving Rabbids</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Rayman Raving Rabbids</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Rayman® Raving Rabbids</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Rayman Raving Rabbids</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>레이맨 엽기토끼</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>瘋狂兔子(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>疯狂兔子(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Ubisoft Montpellier</developer>
+		<publisher>Ubisoft Entertainment</publisher>
+		<date year="2006" month="12" day="8" />
+		<genre>party</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0" />
+		<input players="4">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="0" name="Rayman Raving Rabbids (Europe) (EN,FR,DE,ES,IT,NL).iso" size="4699979776" crc="4ff8e3e3" md5="93087b19813fa71c7b82fe0a983ded10" sha1="ec9d8677eede7859d5703e2670c55c3f4fb101f0" />
+		<case versions="2" />
+	</game>
+	<game name="Tales of Symphonia: Dawn of the New World (Europe) (EN,FR,DE,ES,IT)">
+		<id>RT4PAF</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Tales of Symphonia: Dawn of the New World</title>
+			<synopsis>Set two years after the events of the award-winning Tales of Symphonia for the Nintendo GameCube, Dawn of the New World follows the journey of two new young heroes, Emil Castagnier and Marta Lualdi, as they seek to uncover the mystery of why their world has fallen into ruin. In their quest, their paths will cross with the original cast of Tales of Symphonia including Lloyd and Colette, as well as a summon spirit known as Ratatosk who claims to be the lord of all monsters</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Tales of Symphonia : Dawn of the New World</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Tales of Symphonia: Dawn of the New World</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Tales of Symphonia: Dawn of the New World</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Tales of Symphonia: L'Alba di un Nuovo Mondo</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Tales of Symphonia: Dawn of the New World</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>테일즈 오브 심포니아: 라타토스크의 기사</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>時空幻境 交響曲傳奇 拉塔特斯克的騎士(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>仙乐传说 拉塔托斯克的骑士(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Namco Tales Studio</developer>
+		<publisher>Namco</publisher>
+		<date year="2009" month="11" day="13" />
+		<genre>role-playing</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>language</descriptor>
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="4">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="0" name="Tales of Symphonia: Dawn of the New World (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="15abeb61" md5="462ca4153007c8f2bea2236cf5fdb0dd" sha1="7e2f2a788e4e587385dda51ca0f1adc84fd73b03" />
+	</game>
+	<game name="Wii Sports Resort (USA) (EN,FR,ES)">
+		<id>RZTE01</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN,FR,ES</languages>
+		<locale lang="EN">
+			<title>Wii Sports Resort</title>
+			<synopsis>Wii Sports Resort takes the inclusive, fun and intuitive controls of the original Wii Sports to the next level, introducing a whole new set of entertaining and physically immersive activities. With the deep control enhancements of Wii MotionPlus, veteran Wii users and newcomers alike can enjoy unprecedented gaming precision as they cruise on a water scooter, duel with swords, throw a Frisbee® and much more. This sequel to the popular Wii Sports makes use of the Wii MotionPlus accessory, which gives players the most responsive and realistic experience possible. The Wii MotionPlus accessory, which is included with Wii Sports Resort, plugs into the base of the Wii Remote™ controller and, combined with the accelerometer and sensor bar, provides an experience that gives players an even greater sense of immersion. Just as with Wii Sports, people will love competing against friends and family. As the competition heats up, Wii Sports Resort is as much fun to watch as it is to play. First-time players will find it easy to pick up a Wii Remote and jump into the action.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Wii Sports Resort</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Wii Sports Resort</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Wii Sports Resort</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Wii Sports Resort</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Wii Sports Resort</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Wii Sports Resort</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>Wii 스포츠 리조트</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>Wii運動 度假勝地(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>Wii运动 度假胜地(美)</title>
+			<synopsis />
+		</locale>
+		<developer>Nintendo EAD</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2009" month="7" day="26" />
+		<genre>sports,party,basketball,bowling,golf</genre>
+		<rating type="ESRB" value="E">
+			<descriptor>cartoon violence</descriptor>
+		</rating>
+		<wi-fi players="0">
+			<feature>online</feature>
+			<feature>messageboard</feature>
+		</wi-fi>
+		<input players="4">
+			<control type="wiimote" required="true" />
+			<control type="motionplus" required="true" />
+			<control type="mii" required="true" />
+			<control type="nunchuk" required="false" />
+		</input>
+		<rom version="0" name="Wii Sports Resort (USA) (EN,FR,ES).iso" size="4699979776" crc="c0171bcc" md5="315cdb6b77cd1e1f7189631cb93f0aa2" sha1="6fdb3d807dfb4069769c04966936d599038ba2ef" />
+		<rom version="1" name="Wii Sports Resort (USA) (EN,FR,ES) (v1).iso" size="4699979776" crc="21b4e2ae" md5="ee2f2288e77822bc91aa471967aea1f9" sha1="b5ff7df7525fe226a490937dc9baca6942553ec4" />
+		<case versions="4" />
+	</game>
+	<game name="Sakura Wars: So Long, My Love (USA) (EN)">
+		<id>SAKENS</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Sakura Wars: So Long, My Love</title>
+			<synopsis>The first Sakura Wars game to reach North America, Sakura Wars: So Long, My Love takes the franchise to America with the franchise's first story set in America, following a new hero who joins the US version of the Hanagumi. Demons have appeared in New York, and its up to Shinjirou, Gemini Sunrise and a new cast of characters to take them out. The cast serves as performers during the day and warriors when called upon, continuing series tradition.Sakura Wars is a strategy RPG that features a unique sim-based story system. Character interaction plays a major role in a storyline that never follows a set course, and your responses to the various characters in the game can ultimately change the story content and even the final outcome. The battle system is divided into two main parts; ground combat and air combat. Ground combat takes place using two-legged mechanized suits, which transform into jet fighters to take the fight to the sky. Every mech unit in the game can transform from battle mech mode to jet fighter mode during combat.</synopsis>
+		</locale>
+		<locale lang="ES">
+			<title>Sakura Wars: So Long, My Love</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>사쿠라 대전: 안녕 사랑스런 그대여</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>櫻花大戰5 再見吾愛(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>樱花大战5 再见吾爱(美)</title>
+			<synopsis />
+		</locale>
+		<developer>RED Entertainment / Idea Factory</developer>
+		<publisher>NIS</publisher>
+		<date year="2010" month="1" day="4" />
+		<genre>role-playing,tactical rpg</genre>
+		<rating type="ESRB" value="T">
+			<descriptor>fantasy violence</descriptor>
+			<descriptor>language</descriptor>
+			<descriptor>sexual themes</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="0" name="Sakura Wars: So Long, My Love (USA) (EN).iso" size="8511160320" crc="945a3588" md5="7a1fccc631ec48b0a1a4766b35d9c4dd" sha1="57b919bdebd777c3b8db1428155eb919577f6102" />
+	</game>
+	<game name="Super Mario Galaxy 2 (Europe) (EN,FR,DE,ES,IT)">
+		<id>SB4P01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis>Super Mario Galaxy 2, the sequel to the smash-hit galaxy-hopping original game, includes the amazing gravity-defying, physics-based exploration from the first game, but is loaded with entirely new galaxies and features to challenge and delight players.
+On some stages, Mario can pair up with his dinosaur buddy Yoshi and use his tongue to grab items and spit them back at enemies. Players can also have fun with new items such as a drill that lets our hero tunnel through solid rock.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="FI">
+			<title>Super Mario Galaxy 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>슈퍼 마리오 갤럭시 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>超級瑪利歐銀河2(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>超级马里奥银河2(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2010" month="6" day="11" />
+		<genre>action,adventure,platformer,3d platformer</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0">
+			<feature>messageboard</feature>
+		</wi-fi>
+		<input players="2">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="mii" required="false" />
+		</input>
+		<rom version="1.0" name="Super Mario Galaxy 2 (Europe) (EN,FR,DE,ES,IT) (v1.0).iso" size="4699979776" crc="04637269" md5="c9db57815bc78aac6db07248a1524b80" sha1="b427448646fddbed64667a113fabda5a09d0e84b" />
+		<case versions="4" />
+	</game>
+	<game name="A Boy and His Blob (Europe) (EN)">
+		<id>SBLP5G</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>A Boy and His Blob</title>
+			<synopsis>When Blobolonia is threatened by an evil emperor, the blob comes to earth looking for help. Instead, he finds a young boy. Help the blob dethrone the evil Emperor thats terrorizing Blobolonia and establish a friendship with the blob that will last a lifetime.
+a boy and his blob returns with an all new game play experience! True to the NES version, playing the boy, you feed your Blob jelly beans and watch it transform into cool and useful objects to solve puzzles and escape danger. With its robust and emotionally driven story, challenging puzzles, and visually impressive art style, a boy and his blob is nothing short of a heartwarming experience - that's been winning critical acclaim from around the world.
+
+    * Guide the boy and his blob through 40 breathtaking levels and 40 challenge levels
+    * Use jellybeans to transform blob into amazing objects, from rockets, to space-hoppers and trampolines!
+    * Use teamwork to solve brain-teasing puzzles and take down terrifying bosses
+    * Incredible hand drawn animation makes a boy and his blob one of the most beautiful games on Wii</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>a boy and his blob</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>A Boy and His Blob</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>A Boy and His Blob</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>A Boy and His Blob</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>A Boy and His Blob</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>A Boy and His Blob</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>A Boy and His Blob</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>불가사의한 브로비</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>一個男孩和他的軟泥(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>男孩与软泥(欧)</title>
+			<synopsis />
+		</locale>
+		<locale lang="RU">
+			<title>A Boy and His Blob</title>
+			<synopsis />
+		</locale>
+		<developer>Wayforward Technologies</developer>
+		<publisher>Majesco Sales Inc</publisher>
+		<date year="2009" month="11" day="6" />
+		<genre>action,puzzle,platformer</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="0" name="A Boy and His Blob (Europe) (EN).iso" size="4699979776" crc="08b18d7d" md5="ef5250332b6748a548b73d468f647b1c" sha1="0516cfd3ff8287cd1c1b2a8c180c4f37bdaac877" />
+	</game>
+	<game name="LEGO Star Wars III: The Clone Wars (Europe) (EN,FR,DE,ES,IT,DK)">
+		<id>SC4P64</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,DK</languages>
+		<locale lang="EN">
+			<title>LEGO Star Wars III: The Clone Wars</title>
+			<synopsis>The beloved and critically acclaimed LEGO® Star Wars franchise is back and coming to homes around the world in 2011. The third sequel, LEGO Star Wars III:The Clone Wars, combines the epic stories and iconic characters from the Star Wars universe and hit animated TV series Star Wars: The Clone Wars with all new gameplay features.
+
+Players will enjoy brand new game mechanics allowing them to create, control and explore in a galaxy far, far away like never before. Promising breathtaking visuals as well as new characters and levels, the game also features the signature tongue-in-cheek humor from the LEGO universe. With over 20 story-based missions and 40 bonus levels spanning the entire Clone Wars era, LEGO Star Wars III: The Clone Wars will allow fans to explore endlessly and laugh their way through the Star Wars galaxy in the most humorous, accessible and action-packed LEGO game to date.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>LEGO Star Wars III : The Clone Wars</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>LEGO Star Wars III: The Clone Wars</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>LEGO Star Wars III: The Clone Wars</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>LEGO Star Wars III: La Guerra Dei Cloni</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>LEGO Star Wars III: The Clone Wars</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>LEGO® Star Wars™ III: The Clone Wars™</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>LEGO Star Wars III: The Clone Wars</title>
+			<synopsis />
+		</locale>
+		<locale lang="FI">
+			<title>LEGO Star Wars III: The Clone Wars</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>레고 스타 워즈 III: 클론 전쟁</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>樂高星際大戰3 複製人戰爭(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>乐高星球大战3 克隆人战争(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Traveller's Tales</developer>
+		<publisher>LucasArts Entertainment</publisher>
+		<date year="2011" month="3" day="25" />
+		<genre>action,adventure</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="2">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="1" name="LEGO Star Wars III: The Clone Wars (Europe) (EN,FR,DE,ES,IT,DK) (v1).iso" size="4699979776" crc="616d9fea" md5="3782d62d67d8a8ca4b304576d12c2403" sha1="70a108b66af10865ca496d60ef77f4ecf05ec209" />
+		<rom version="0" name="LEGO Star Wars III: The Clone Wars (Europe) (EN,FR,DE,ES,IT,DK).iso" size="4699979776" crc="c91366fb" md5="6f0c4344227ccba07f1983e18e473cdf" sha1="a225e244ef18c521c7bc11fc138d71cf3e05a7fa" />
+	</game>
+	<game name="Call of Duty: Black Ops (USA) (EN)">
+		<id>SC7E52</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Call of Duty: Black Ops</title>
+			<synopsis>Black Ops is a first-person shooter. The player assumes the role of a foot soldier and thus has access to various firearms, of which two at a time can be carried, as well as explosives such as grenades and other equipment to fight enemies. When players are close enough to an enemy, they can perform a melee attack which ensures a one-hit-kill.
+
+A character can be positioned in one of the three stances: standing, crouching, or prone; each affecting the character's rate of movement, accuracy, and stealth. The player can directly dive prone from a standing position. The player can momentarily run faster before getting tired. When the character has taken damage, the screen glows red. Health regenerates by avoiding damage. When the character is within the blast radius of a live grenade, a marker indicates the direction of the grenade, helping the player to either flee or throw it back.
+
+The game features a variety weapons such as crossbows (with alternative explosive ammunition), Dragon's Breath rounds and ballistic knives.</synopsis>
+		</locale>
+		<locale lang="ES">
+			<title>Call of Duty: Black Ops</title>
+			<synopsis />
+		</locale>
+		<locale lang="JA">
+			<title>コール オブ デューティ ブラック・オプス</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>콜 오브 듀티: 블랙 옵스</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>決勝時刻 黑色行動(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>使命召唤 黑色行动(美)</title>
+			<synopsis />
+		</locale>
+		<developer>Treyarch</developer>
+		<publisher>Activision</publisher>
+		<date year="2010" month="11" day="9" />
+		<genre>action,shooter,first-person shooter</genre>
+		<rating type="ESRB" value="M">
+			<descriptor>violence</descriptor>
+			<descriptor>language</descriptor>
+		</rating>
+		<wi-fi players="10">
+			<feature>online</feature>
+			<feature>download</feature>
+			<feature>score</feature>
+		</wi-fi>
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+			<control type="zapper" required="false" />
+			<control type="microphone" required="false" />
+			<control type="keyboard" required="false" />
+		</input>
+		<rom version="0" name="Call of Duty: Black Ops (USA) (EN).iso" size="4699979776" crc="e46478bb" md5="ed5ff8d096458ef48a733959c37a51f2" sha1="04b092e069caec831ce06b1e6f2c1697ca077fa9" />
+	</game>
+	<game name="Call of Duty: Black Ops (USA) (EN)">
+		<id>SC7Z52</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Call of Duty: Black Ops</title>
+			<synopsis>Black Ops is a first-person shooter. The player assumes the role of a foot soldier and thus has access to various firearms, of which two at a time can be carried, as well as explosives such as grenades and other equipment to fight enemies. When players are close enough to an enemy, they can perform a melee attack which ensures a one-hit-kill.
+
+A character can be positioned in one of the three stances: standing, crouching, or prone; each affecting the character's rate of movement, accuracy, and stealth. The player can directly dive prone from a standing position. The player can momentarily run faster before getting tired. When the character has taken damage, the screen glows red. Health regenerates by avoiding damage. When the character is within the blast radius of a live grenade, a marker indicates the direction of the grenade, helping the player to either flee or throw it back.
+
+The game features a variety weapons such as crossbows (with alternative explosive ammunition), Dragon's Breath rounds and ballistic knives.</synopsis>
+		</locale>
+		<locale lang="PT">
+			<title>Call of Duty: Black Ops</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>콜 오브 듀티: 블랙 옵스</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>決勝時刻 黑色行動(英)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>使命召唤 黑色行动(英)</title>
+			<synopsis />
+		</locale>
+		<developer>Treyarch</developer>
+		<publisher>Activision</publisher>
+		<date year="2010" month="11" day="9" />
+		<genre>action,first-person shooter</genre>
+		<rating type="ESRB" value="M">
+			<descriptor>violence</descriptor>
+			<descriptor>language</descriptor>
+		</rating>
+		<wi-fi players="10">
+			<feature>online</feature>
+			<feature>download</feature>
+			<feature>score</feature>
+		</wi-fi>
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+			<control type="zapper" required="false" />
+			<control type="microphone" required="false" />
+			<control type="keyboard" required="false" />
+		</input>
+		<rom version="0" name="Call of Duty: Black Ops (USA) (EN).iso" size="4699979776" crc="448a4725" md5="861fab38cefe293cae1bc4044720e9a2" sha1="7ddf0231b56a96d0c5d30d9b29b4236d83980f46" />
+	</game>
+	<game name="de Blob 2 (Europe) (EN,FR,DE,ES,IT,NL)">
+		<id>SDBP78</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,NL</languages>
+		<locale lang="EN">
+			<title>de Blob 2</title>
+			<synopsis>Comrade Black is back and so is his war on color. Disguised as Papa Blanc, Comrade Black is rigging the city's election and if he wins, there will be no stopping him or his brainwashing new cult from taking over Prisma City – that is, until de Blob comes back to re-ignite the color revolution!
+
+de Blob must color his way through the enormous and polluted Prisma City that is filled with factories, ice stations, bio-domes and a massive array of underground bunker levels to match every surface level environment. To navigate the dazzling depth and complexity of Prisma City, de Blob has teamed up with a sassy robot side-kick named Pinky, who helps him to triumph in fun and co-operative ways.
+
+Inside! Outside! Underground! Take the fight against Comrade Black into another dimension as Blob explores every nook and cranny of Prisma City. From 3D platforming to classic 2D sidescrolling, Blob won't stop 'til the last Inky drops!</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>de Blob 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>de Blob 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>de Blob 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>de Blob 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>de Blob 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>de Blob 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>더 블랍 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>顏料寶貝2(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>颜料宝贝2(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Blue Tongue Entertainment</developer>
+		<publisher>THQ</publisher>
+		<date year="2011" month="2" day="25" />
+		<genre>action,adventure,puzzle,platformer,3d platformer</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="2">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="0" name="de Blob 2 (Europe) (EN,FR,DE,ES,IT,NL).iso" size="4699979776" crc="353af7b0" md5="6bcc1b3c43ad431ee70b4d6c73fa9cb8" sha1="15e0f5ef1e98bd7de6bd38d26b006d7d6d420ff9" />
+	</game>
+	<game name="Donkey Kong Country Returns (Europe) (EN,FR,DE,ES,IT)">
+		<id>SF8P01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Donkey Kong Country Returns</title>
+			<synopsis>Donkey Kong Country was one of the most popular destinations on the Super Nintendo. Now, you can take a return trip in this reinvention of an all-time favorite. Donkey Kong Country Returns with the classic side-scrolling play that made the original so popular, now rendered with new levels and vibrant 3D environments. When Donkey Kong's banana stash is stolen, he goes on a quest to get them back. This time, Diddy Kong joins the adventure, opening up the franchise's first opportunity for co-op play. Diddy can hop on and off Donkey Kong's back any time, giving rookies a chance to ride along when the going gets too tough.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Donkey Kong Country Returns</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Donkey Kong Country Returns</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Donkey Kong Country Returns</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Donkey Kong Country Returns</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Donkey Kong Country Returns</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Donkey Kong Country Returns</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Donkey Kong Country Returns</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>동키콩 리턴즈</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>大金剛再起(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>大金刚国度 回归(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Retro Studios</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2010" month="12" day="3" />
+		<genre>action,platformer</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0" />
+		<input players="2">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="false" />
+		</input>
+		<rom version="0" name="Donkey Kong Country Returns (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="a1c33316" md5="8ecfcd59ed3fa9241af62f694ebcb343" sha1="9c957bb34e46c3c6fd9e48acb09dfcb9933301cf" />
+		<case versions="2" />
+	</game>
+	<game name="The Last Story (Europe) (EN,FR,DE,ES,IT,JA)">
+		<id>SLSP01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,JA</languages>
+		<locale lang="EN">
+			<title>The Last Story</title>
+			<synopsis>Take charge of a band of mercenaries and journey with them into an epic and cinematic adventure in The Last Story for Wii.
+
+The Last Story blends beautiful visual design with an innovative real-time battle system and captivating tales of camaraderie. Players will explore secret-filled locations scattered across Lazulis Island, the heart of a human empire and scene of an unfolding drama that will bring hostilities between two ancient races to a head. Among the band of mercenaries under your control is Zael, a warrior imbued with rare powers and intrigued by the notion of one day becoming an honourable knight. But as Zael and his mercenary friends reach the island's capital city and find themselves drawn into official affairs, they discover that honour is one quality that can never be taken for granted.
+
+Central to gameplay in The Last Story is a combat system that calls on players to take the lead in employing tactical teamwork. By using the special "Gathering" ability, the character under your control will become the focal point for enemy aggression, freeing team-mates up to perform specific tasks or attacks and recover their health. Balancing out your use of Gathering is key, as constantly taking the hits for your team is not an option!
+
+The Last Story draws you deeper into the drama of each battle by seamlessly blending cinematic cut-scenes with the combat, and also keeps things flowing by having characters discuss key plot points during normal gameplay - advancing the story without breaking from the action. The option of using either an automatic or manual attack system means players of all skill levels can alter the level of challenge to suit their abilities. And once you feel confident that you've mastered the finer points of fighting, there's a whole other arena in which to test your skills, with The Last Story offering cooperative and competitive online battles for 2-6 players.
+
+Exclusively for Wii, The Last Story draws you into a world of beauty and breathless action, inviting you to become part of a band of friends at the centre of an unforgettable adventure.
+
+- Experience an epic and cinematic new action RPG
+- Master a deep combat system in action-packed battles, and compete or cooperate with up to five other players in online battles.
+- Witness a visually stunning world and unearth the secrets of an island as part of a gang of mercenaries.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>The Last Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>The Last Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>The Last Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>The Last Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>The Last Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>The Last Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>The Last Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>마지막 이야기</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>夢幻終章(日)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>最后的故事(日)</title>
+			<synopsis />
+		</locale>
+		<developer>Mistwalker</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2012" month="2" day="24" />
+		<genre>action,role-playing,action rpg</genre>
+		<rating type="PEGI" value="16">
+			<descriptor>violence</descriptor>
+			<descriptor>online</descriptor>
+		</rating>
+		<wi-fi players="6">
+			<feature>online</feature>
+			<feature>wiimmfi</feature>
+		</wi-fi>
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="0" name="The Last Story (Europe) (EN,FR,DE,ES,IT,JA).iso" size="8511160320" crc="aaf574d4" md5="a85b1f8b40860789fc3a6649d5231819" sha1="37e97fbbac7716fdc25b7d4ecee40042aaa242d9" />
+		<case versions="3" />
+	</game>
+	<game name="Rune Factory: Tides of Destiny (USA) (EN)">
+		<id>SO3EE9</id>
+		<type />
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Rune Factory: Tides of Destiny</title>
+			<synopsis>Aden and Sonja are close friends. Then one day they wake up closer than ever - trapped in the same body! The same mysterious curse that's fused their souls together has also transformed their peaceful Fenith Island home into an unfamiliar new world. Explore your strange new surroundings as you try to undo the curse and return your home to normalcy. Encounter quirky characters willing to aid your journey - sometimes in unexpected ways. You'll also get a giant assist from a giant golem named Ymir. His massive size will help Aden and Sonja battle monsters, cross churning oceans, discover hidden islands and treasures, and more.</synopsis>
+		</locale>
+		<locale lang="ES">
+			<title>Rune Factory: Tides of Destiny</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>룬 팩토리: 운명의 흐름</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>符文工廠 藍海奇緣(美)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>符文工房 蓝海奇缘(美)</title>
+			<synopsis />
+		</locale>
+		<developer>Neverland </developer>
+		<publisher>Natsume</publisher>
+		<date year="2011" month="10" day="11" />
+		<genre>role-playing</genre>
+		<rating type="ESRB" value="E10+">
+			<descriptor>fantasy violence</descriptor>
+			<descriptor>mild suggestive themes</descriptor>
+			<descriptor>use of alcohol</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="0" name="Rune Factory: Tides of Destiny (USA) (EN).iso" size="4699979776" crc="f4b7b417" md5="404672b23263c77a281cd1bd84692cfd" sha1="d52b0027c21d7f9910aa1f7024452e81487c2fbd" />
+	</game>
+	<game name="Rayman Origins (Europe) (EN,FR,DE,ES,IT,NL)">
+		<id>SOJP41</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,NL</languages>
+		<locale lang="EN">
+			<title>Rayman Origins</title>
+			<synopsis>Ever wondered what lies at the root of the Rayman madness? Find out in Rayman Origins! Romp through a gigantic new Rayman universe that covers 12 worlds and 60 levels, and shows you the roots of Rayman. It comes stuffed with over 100 characters, so you never know who - or what - you might encounter! Pick up some bizarre new abilities, including dives, slaps, and the show-stopping HairlyCopter. Use your powers to battle bosses that get weirder (think evil, meat-eating flower) and more epic as the game goes on. Adventure in single player, or have friends join as Globox or one of two playable Teensies in drop-in/drop-out co-op play. 
+</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Rayman Origins</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Rayman Origins</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Rayman Origins</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Rayman Origins</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Rayman Origins</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Rayman Origins</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Rayman Origins</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>레이맨 오리진즈</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>雷射超人 起源(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>雷曼 起源(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Ubisoft Montpellier</developer>
+		<publisher>Ubi Soft Entertainment</publisher>
+		<date year="2011" month="11" day="25" />
+		<genre>action,adventure</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>fear</descriptor>
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="4">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="false" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="0" name="Rayman Origins (Europe) (EN,FR,DE,ES,IT,NL).iso" size="4699979776" crc="15d2e3f3" md5="198cc22f33ba10b995ad24073fb7a950" sha1="1840214a394b470322f1889229df60baa38693c0" />
+	</game>
+	<game name="The Legend of Zelda: Skyward Sword (Europe) (EN,FR,DE,ES,IT)">
+		<id>SOUP01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>The Legend of Zelda: Skyward Sword</title>
+			<synopsis>The Legend of Zelda: Skyward Sword introduces full motion control enabled by the Wii MotionPlus accessory, which synchronizes player movements with Link's actions while offering intuitive play control.
+
+With the Wii MotionPlus accessory, every movement of Link's sword matches the player's motion with exact precision. If players motion left to right, Link swings from left to right. The precision play control is applied to enemies as well, as players must contemplate strategy when battling opponents that actively try to defend against attacks. </synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>The Legend of Zelda : Skyward Sword</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>The Legend of Zelda: Skyward Sword</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>The Legend of Zelda: Skyward Sword</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>The Legend of Zelda: Skyward Sword</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>The Legend of Zelda: Skyward Sword</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>The Legend of Zelda: Skyward Sword</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>The Legend of Zelda: Skyward Sword</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>젤다의 전설: 스카이워드 소드</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>薩爾達傳說 天空之劍(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>萨尔达传说 天空之剑(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Nintendo EAD</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2011" month="11" day="18" />
+		<genre>action,adventure</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="motionplus" required="true" />
+		</input>
+		<rom version="0" name="The Legend of Zelda: Skyward Sword (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="d7ac6bdd" md5="f32bd185cb71ec9d87d2a65c9385d3d8" sha1="6e2dd566757adfd970e24e2da3cec81fedd4087b" />
+		<rom version="1" name="The Legend of Zelda: Skyward Sword (Europe) (EN,FR,DE,ES,IT) (v1).iso" size="4699979776" crc="96e2705b" md5="ea5745a17a1a4e999b5443be839a5c6f" sha1="110c5dff4a54a961bea8237ac03d4e59c167bca6" />
+		<rom version="2" name="The Legend of Zelda: Skyward Sword (Europe) (EN,FR,DE,ES,IT) (v2).iso" size="4699979776" crc="5f637031" md5="d2df2574a51fc31472b291402295686d" sha1="6c6fbfb1dfb976c5ab8c044031a6487e95f85f45" />
+		<case versions="4" />
+	</game>
+	<game name="Pandora's Tower (Europe) (EN,FR,DE,ES,IT)">
+		<id>SX3P01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Pandora's Tower</title>
+			<synopsis>Ceres has been chosen to sing at the Harvest Festival, but when the action is about to start a horde of monsters attack the kingdom, knocking her unconscious. With the help of merchant Graiai, Ende discovers that Ceres has been cursed and the only way to save is to travel to the mysterious Tower of Pandora.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Pandora's Tower</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Pandora's Tower</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Pandora's Tower</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Pandora's Tower</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Pandora's Tower</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Pandora's Tower</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Pandora's Tower</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>판도라의 탑</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>潘朵拉之塔 直到你身邊 (欧)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>潘朵拉之塔 直到你身边 (歐)</title>
+			<synopsis />
+		</locale>
+		<developer>Ganbarion</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2012" month="4" day="11" />
+		<genre>action,role-playing,action rpg</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="0" name="Pandora's Tower (Europe) (EN,FR,DE,ES,IT).iso" size="4699979776" crc="4acb6d26" md5="518bfc0cb7e374f85568ca88975c7ef6" sha1="ff425322460a98aa8f56335372ba0d696450ee28" />
+		<case color="000000" versions="3" />
+	</game>
+	<game name="Xenoblade Chronicles (Europe) (EN,FR,DE,ES,IT)">
+		<id>SX4P01</id>
+		<type />
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Xenoblade Chronicles</title>
+			<synopsis>Join the battle for Bionis to repel the invasion of a terrifying mechanical army and uncover the secrets of a mystical sword called the Monado in Xenoblade.
+
+Xenoblade Chronicles is an epic role-playing game which takes place on an immense game world on the remains of two giant titans, and features fast-paced real-time battling. The game heavily focuses on exploring vast landscapes and immerses you into the game with cinematic cut scenes.
+
+The story focuses on Shulk and the Monado, a mystical sword that gives his bearer great powers, and a war between humans and robots.
+
+The game’s real-time battles has an action oriented approach, giving you the chance to unleash special attacks and strategies by selecting them from a command gauge; the battling also is interlinked with the affinity between characters.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Xenoblade Chronicles</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Xenoblade Chronicles</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Xenoblade Chronicles</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Xenoblade Chronicles</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Xenoblade Chronicles</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Xenoblade Chronicles</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Xenoblade Chronicles</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>제노블레이드 연대기</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>異域神劍(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>异度之刃(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Monolith Soft</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2011" month="8" day="19" />
+		<genre>role-playing</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>language</descriptor>
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="0" name="Xenoblade Chronicles (Europe) (EN,FR,DE,ES,IT).iso" size="8511160320" crc="96abeb7c" md5="7a8ab73269be9a81a8fac07d2e9c5edb" sha1="d4ba488ebeb4338331b584ba36208559b029bad5" />
+		<case versions="3" />
+	</game>
+	<game name="Phoenix Wright: Ace Attorney Justice for All (USA) (EN)">
+		<id>W2GE</id>
+		<type>WiiWare</type>
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Phoenix Wright: Ace Attorney Justice for All</title>
+			<synopsis>Hold It!
+
+Phoenix Wright is back, as the second game in the popular Ace Attorney handheld franchise comes to WiiWare! As Phoenix Wright, you’ll play through four shocking new cases in first person perspective! The game features two unique game play modes. In Investigations Mode you’ll survey crime scenes, interview witnesses and gather evidence. You’ll then present findings, listen to testimonials and examine witnesses in Court Mode. Justice For All also includes a new “Psyche-Lock” feature that allows Phoenix to use a line of questioning to reveal inconsistencies in witness testimony.</synopsis>
+		</locale>
+		<locale lang="ES">
+			<title>Phoenix Wright: Ace Attorney Justice for All</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>역전재판 2</title>
+			<synopsis />
+		</locale>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<date year="2010" month="2" day="15" />
+		<genre>adventure,puzzle</genre>
+		<rating type="ESRB" value="T">
+			<descriptor>blood</descriptor>
+			<descriptor>mild violence</descriptor>
+			<descriptor>suggestive themes</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="" name="Phoenix Wright: Ace Attorney Justice for All (USA) (EN).wad" />
+		<case color="" versions="3" />
+	</game>
+	<game name="Strong Bad's Cool Game for Attractive People Episode 1 - Homestar Ruiner (Europe) (EN)">
+		<id>WBXP</id>
+		<type>WiiWare</type>
+		<region>PAL</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Strong Bad's Cool Game for Attractive People Episode 1 - Homestar Ruiner</title>
+			<synopsis>Charming. Suave. Awesome. These are the words Strong Bad would use to describe himself. In a world gone mad, only one man can be trusted to save the day. A man with an attitude. A man called Strong Bad.
+
+As the star of the Homestar Runner web cartoons, Strong Bad has been answering emails (in boxing gloves), pranking his friends, pummeling his enemies, and making people with questionable taste snort milk out of their noses for years now. And he's branched out to star in Strong Bad’s Cool Game for Attractive People, a 5-episode series.
+
+In Episode 1: Homestar Ruiner, when Strong Bad's plans to beat the snot out of Homestar backfire, he ends up with an unwanted houseguest cramping his style. Now he needs to get life back to normal, by any means possible. But wait, there's more! Teen Girl Squad comics! Achievements! Funny costumes! Arcade games! You can even send pictures and emails to Wii friends using Strong Bad's computer! So how about it? Can you handle Strong Bad's style?</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Strong Bad Episode 1: Homestar Ruiner</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Strong Bad Episode 1: Homestar Ruiner</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Strong Bad Episode 1: Homestar Ruiner</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Strong Bad Episode 1: Homestar Ruiner</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Strong Bad Episode 1: Homestar Ruiner</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Strong Bad Episode 1: Homestar Ruiner</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>스트롱 배드 에피소드 1: 홈스타 유적</title>
+			<synopsis />
+		</locale>
+		<developer>Telltale Games</developer>
+		<publisher>Telltale Games</publisher>
+		<date year="2008" month="8" day="15" />
+		<genre>action,adventure,puzzle</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>language</descriptor>
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0">
+			<feature>online</feature>
+			<feature>download</feature>
+			<feature>messageboard</feature>
+		</wi-fi>
+		<input players="1">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="" name="Strong Bad's Cool Game for Attractive People Episode 1 - Homestar Ruiner (Europe) (EN).wad" crc="538e36aa" md5="a507bd39fd18b90a81960a3d36b46b24" sha1="f3ffc25f64bb4e523438fcc391c2ce4fe4303101" />
+		<case color="" />
+	</game>
+	<game name="Cave Story (Europe) (EN)">
+		<id>WCVP</id>
+		<type>WiiWare</type>
+		<region>PAL</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Cave Story</title>
+			<synopsis>Arguably the most well-known indie game of all time, Cave Story features a completely original storyline wrapped with personality and mystery. An action-adventure game from well-known independent designer, Daisuke Amaya - or Pixel to his fans, Cave Story overflows with charm and character and takes you into a rare world where a curious race of innocent rabbit-like creatures, called Mimigas, run free. 
+
+You wake up in a dark cave with no memory of who you are, where you came from or why you're in such a place. On discovering Mimiga Village, you discover that the once-carefree Mimigas are at the hands of a maniacal scientist. The Mimigas’ only hope rests squarely on the shoulders of a quiet, amnesiac boy who can't even remember his own name. 
+
+There are 15 levels to explore, over 20 boss battles and 10 unique weapons to find and upgrade. Featuring new character designs and three unique endings, it’s up to you to stop the delusional villain and save the Mimigas!
+</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Cave Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Cave Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Cave Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Cave Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Cave Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Cave Story</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>동굴 이야기</title>
+			<synopsis />
+		</locale>
+		<developer>Studio Pixel, Nicalis</developer>
+		<publisher>Nicalis</publisher>
+		<date year="2010" month="12" day="10" />
+		<genre>action,adventure</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="classiccontroller" required="false" />
+			<control type="gamecube" required="false" />
+		</input>
+		<rom version="" name="Cave Story (Europe) (EN).wad" />
+		<case color="" />
+	</game>
+	<game name="FINAL FANTASY IV: THE AFTER YEARS (Europe) (EN,FR)">
+		<id>WF4P</id>
+		<type>WiiWare</type>
+		<region>PAL</region>
+		<languages>EN,FR</languages>
+		<locale lang="EN">
+			<title>FINAL FANTASY IV: THE AFTER YEARS</title>
+			<synopsis>FINAL FANTASY IV: THE AFTER YEARS is the sequel to the hit RPG, FINAL FANTASY IV.
+
+The story takes place many years after the original and centres on a young man named Ceodore, the son of the paladin, Cecil, and the white mage, Rosa, who with their loyal and steadfast friends once saved the world from the evil born of the second moon.
+ 
+Now, monsters have begun reappearing in a world that had finally attained peace. The second moon has returned anew. What tidings does this ominous harbinger bring? Familiar faces and new allies join the battle to save the Blue Planet once more from a yet darker threat.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>FINAL FANTASY IV : LES ANNÉES SUIVANTE</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>FINAL FANTASY IV: THE AFTER YEARS</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>FINAL FANTASY IV: THE AFTER YEARS</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>FINAL FANTASY IV: THE AFTER YEARS</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>FINAL FANTASY IV: THE AFTER YEARS</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Final Fantasy IV: The After Years</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>파이널 판타지 IV: 몇 년 후</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>最终幻想4后传 月之归还(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Square Enix</developer>
+		<publisher>Square Enix</publisher>
+		<date year="2009" month="6" day="5" />
+		<genre>role-playing</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0">
+			<feature>online</feature>
+			<feature>download</feature>
+		</wi-fi>
+		<input players="4">
+			<control type="wiimote" required="true" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="" name="FINAL FANTASY IV: THE AFTER YEARS (Europe) (EN,FR).wad" crc="803e83ac" md5="83566e0c8e19d3fd5d683ba6ea1e6eda" sha1="c6116ed6a3c89098f96b6e8e4ba7a9c84b687dba" />
+		<case color="" versions="4" />
+	</game>
+	<game name="Fluidity (USA) (EN)">
+		<id>WFLE</id>
+		<type>WiiWare</type>
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Fluidity</title>
+			<synopsis>Fluidity combines an amazing physics engine that realistically models flowing water with innovative puzzle game play. Using the three forms of water – liquid, ice and cloud –players will solve challenging puzzles across multiple chapters of an illustrated magical book called Aquaticus.</synopsis>
+		</locale>
+		<locale lang="ES">
+			<title>Fluidity</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>플루이디티</title>
+			<synopsis />
+		</locale>
+		<developer>Curve Studios</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2010" month="12" day="6" />
+		<genre>puzzle</genre>
+		<rating type="ESRB" value="E" />
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="" name="Fluidity (USA) (EN).wad" />
+		<case color="" />
+	</game>
+	<game name="Hydroventure (Europe) (EN,FR,DE,ES,IT)">
+		<id>WFLP</id>
+		<type>WiiWare</type>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Hydroventure</title>
+			<synopsis>Take control of a body of water inside a magical book called the Aquaticus, where an evil force is causing chaos. Transform between water, ice and steam to fight enemies, solve puzzles and collect the Rainbow Drops scattered across the book's pages.
+Whatever challenge you’re tackling, Hydroventure is unique, diverse and refreshing - just like water itself!</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Hydroventure</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Hydroventure</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Hydroventure</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Hydroventure</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Hydroventure</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Hydroventure</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>하이드로벤처</title>
+			<synopsis />
+		</locale>
+		<developer>Curve Studios</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2010" month="12" day="24" />
+		<genre>puzzle</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="" name="Hydroventure (Europe) (EN,FR,DE,ES,IT).wad" />
+		<case color="" />
+	</game>
+	<game name="World of Goo (Europe) (EN,FR,DE,ES,IT,NL)">
+		<id>WGOP</id>
+		<type>WiiWare</type>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,NL</languages>
+		<locale lang="EN">
+			<title>World of Goo</title>
+			<synopsis>World of Goo is an award-winning physics-based puzzle/construction game made entirely by two guys. Grab living, squirming, talking globs of goo to build structures, bridges, cannonballs, zeppelins, and giant tongues. The millions of Goo Balls that live in the beautiful World of Goo are curious to explore - but they don't know they are in a game, or that they are extremely delicious.
+
+World of Goo Corporation is contractually obligated to state that everyone is a winner and is enthusiastic to celebrate everyone's goo building opportunities equally.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>World of Goo</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>World of Goo</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>World of Goo</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>World of Goo</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>World of Goo</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>World of Goo</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>구의 세계</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>粘粘世界(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>2D Boy</developer>
+		<publisher>2D Boy</publisher>
+		<date year="2008" month="12" day="19" />
+		<genre>puzzle</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0">
+			<feature>online</feature>
+			<feature>score</feature>
+			<feature>wiimmfi</feature>
+		</wi-fi>
+		<input players="4">
+			<control type="wiimote" required="true" />
+		</input>
+		<rom version="1.0" name="World of Goo (Europe) (EN,FR,DE,ES,IT,NL) (v1.0).wad" crc="444e2220" md5="76c801c40f1b6631638284af625d03cf" sha1="392e7d6d1f8fac12ae9387d8b69270408ff57a2f" />
+		<case color="" />
+	</game>
+	<game name="Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal (Europe) (EN)">
+		<id>WILP</id>
+		<type>WiiWare</type>
+		<region>PAL</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal</title>
+			<synopsis>A new Monkey Island adventure dawns with Guybrush Threepwood in a typically tight spot. With his beloved (if a little stubborn) wife Elaine having been kidnapped by zombie pirate LeChuck, Guybrush sets out on a collision course with his old foe to settle things once and for all.
+
+Of course, finishing off LeChuck is something of a tall order, and only after a consultation with the mysterious Voodoo Lady is Guybrush suitably prepared for the task at hand. Having collected nearly all of the ingredients necessary to forge The Cursed Cutlass of Kaflu, Guybrush prepares himself to strike the decisive blow in his never-ending feud with LeChuck.
+
+But this is Guybrush Threepwood we’re talking about, and nothing is necessarily as straightforward as it appears. In fact, what might be his greatest moment could very quickly descend into farce and act as a starting point for his most challenging and outrageous adventure yet...</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Tales of Monkey Island Chapter 1: Launch of the Screaming Narwhal</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Tales of Monkey Island Chapter 1: Launch of the Screaming Narwhal</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Tales of Monkey Island: Episodio 1 - Launch of the Screaming Narwhal</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Tales of Monkey Island Chapter 1: Launch of the Screaming Narwhal</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>Tales of Monkey Island Chapter 1: Launch of the Screaming Narwhal</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>Tales of Monkey Island Chapter 1: Launch of the Screaming Narwhal</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>원숭이 섬의 이야기: 1 장 - 소리지르는 일각고래 내보내기</title>
+			<synopsis />
+		</locale>
+		<developer>Telltale Games</developer>
+		<publisher>Telltale Games</publisher>
+		<date year="2009" month="7" day="31" />
+		<genre>adventure</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="false" />
+		</input>
+		<rom version="" name="Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal (Europe) (EN).wad" crc="3a35902c" md5="688438a2b5cf54e3e5809e2d5d3c7a30" sha1="d6107f6c0fc4e5e314b521f712f82a0e51123139" />
+		<case color="" />
+	</game>
+	<game name="Bejeweled 2 (USA) (EN)">
+		<id>WJWE</id>
+		<type>WiiWare</type>
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Bejeweled 2</title>
+			<synopsis>Take the classic game of gem-swapping to euphoric new heights! Adapted from its predecessor, Bejeweled 2 features four unique ways to play. Solve handcrafted brain teasers in puzzle mode while up against the clock or kick back, relax and enjoy endless mode. With awe-inspiring planetary backdrops, explosive new gems and dazzling special effects, Bejeweled 2 is more wildly addictive than ever before!</synopsis>
+		</locale>
+		<locale lang="ES">
+			<title>Bejeweled 2</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>비쥬얼드 2</title>
+			<synopsis />
+		</locale>
+		<developer>Engine Software</developer>
+		<publisher>PopCap Games</publisher>
+		<date year="2010" month="6" day="14" />
+		<genre>puzzle</genre>
+		<rating type="ESRB" value="E" />
+		<wi-fi players="1">
+			<feature>online</feature>
+			<feature>score</feature>
+			<feature>wiimmfi</feature>
+		</wi-fi>
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="mii" required="true" />
+			<control type="nunchuk" required="false" />
+			<control type="classiccontroller" required="false" />
+		</input>
+		<rom version="" name="Bejeweled 2 (USA) (EN).wad" />
+		<case color="" versions="2" />
+	</game>
+	<game name="LostWinds - Winter of the Melodias (Europe) (EN,FR,DE,ES,IT,NL)">
+		<id>WLOP</id>
+		<type>WiiWare</type>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,NL</languages>
+		<locale lang="EN">
+			<title>LostWinds - Winter of the Melodias</title>
+			<synopsis>Little time has passed since the events which unfolded between Toku, Enril, Deo and Magmok in “LostWinds”.
+
+The famous explorer Notéa's sudden return from an expedition brings with it saddening news. Whilst searching for the ruins of the Melodia City, Toku's mother Magdi has mysteriously disappeared. The only clues to her whereabouts lie within the tattered remains of her treasured journal.
+
+As repayment for saving his life, the ancient Guardian Magmok pledges his assistance to Toku and Enril as they head up into the mountains in search of Magdi.
+
+Toku and Enril arrive at Summerfalls Village, a picturesque location that has been beset by an eternal winter. Even more worryingly, its people now live in fear of ferocious monsters who hide in the snow.
+
+Fearing the worst, and with the chilling cold taking its toll, Toku and Enril seek the help of Sonté the Spirit of Seasons. Sonté's season-changing powers will provide the key to unravelling the plight of Summerfalls, and unearth an ancient curse that haunts the Melodia City.
+
+As events continue to take unexpected turns Toku and Enril venture onward. Wielding their new powers with care in the face of potentially fatal dilemmas, Toku and Enril are plunged into a race against time to save not only the life of Toku's mother but also the future of Mistralis...</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>LostWinds : Winter of the Melodias</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>LostWinds: Winter of the Melodias</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>LostWinds: Winter of the Melodias</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>LostWinds: Winter of the Melodias</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>LostWinds: Winter of the Melodias</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>LostWinds: Winter of the Melodias</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>바람을 찾아서: 멜로디아의 겨울</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>迷失之风 冬季铃音(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Frontier Developments</developer>
+		<publisher>Frontier Developments</publisher>
+		<date year="2009" month="10" day="9" />
+		<genre>action,adventure,platformer</genre>
+		<rating type="PEGI" value="7" />
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="" name="LostWinds - Winter of the Melodias (Europe) (EN,FR,DE,ES,IT,NL).wad" crc="11036756" md5="c30d6ff86dbaac85692d93bf43cade1e" sha1="1b05c180bbbe20d03f32bbfacd2734c613b2f8f5" />
+		<case color="" />
+	</game>
+	<game name="LostWinds (Europe) (EN,FR,DE,ES,IT,NL)">
+		<id>WLWP</id>
+		<type>WiiWare</type>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,NL</languages>
+		<locale lang="EN">
+			<title>LostWinds</title>
+			<synopsis>LostWinds is a fresh, enchanting adventure that lets you wield the awesome powers of Enril the wind spirit - from raging tornados to the gentlest breeze – to guide and protect Toku, a young boy who is the only one who can help you release the curse placed upon the world of Mistralis and its people by evil Balasar.
+ 
+Mistralis is a stunningly presented, magical land full of wonder and intrigue that bursts to life with your every action and exploration. LostWinds’ novel, playful controls let you use Enril’s elemental powers to jump and glide Toku through Mistralis’ different regions, buffet and smash enemies and solve puzzles on their journey to a dramatic showdown.
+ 
+Bursting with new gameplay ideas that embrace the Wii Remote, LostWinds puts the power of the wind in the palm of your hand.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>LostWinds</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>LostWinds</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>LostWinds</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>LostWinds</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>LostWinds</title>
+			<synopsis />
+		</locale>
+		<locale lang="DK">
+			<title>LostWinds</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>바람을 찾아서</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHTW">
+			<title>迷失之風(歐)</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>迷失之风(欧)</title>
+			<synopsis />
+		</locale>
+		<developer>Frontier Developments</developer>
+		<publisher>Frontier Developments</publisher>
+		<date year="2008" month="5" day="20" />
+		<genre>action,platformer</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="nunchuk" required="true" />
+		</input>
+		<rom version="" name="LostWinds (Europe) (EN,FR,DE,ES,IT,NL).wad" crc="ae312091" md5="d70a1f28c739b41844bd62380f33aea5" sha1="56d8ef446ca2a56d41a568e035e80670775bb0b5" />
+		<case color="" />
+	</game>
+	<game name="Paper Mario: The Thousand-Year Door (Europe) (EN,FR,DE,ES,IT)">
+		<id>G8MP01</id>
+		<type>GameCube</type>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Paper Mario: The Thousand-Year Door</title>
+			<synopsis>Get ready for a new role-playing adventure as Mario returns to paper form to stop a dangerous threat. In Paper Mario 2, Mario can dodge, inflict damage, and impress the crowd to strengthen his attacks. Also, Mario and his friends have more paper abilities. They can now turn sideways to slip through cracks, fold into a paper airplane to fly, roll into a tube, and more. They can also use a variety of items like hammers and thunderbolts to defeat their enemies.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Paper Mario: La Porte Millénaire</title>
+			<synopsis />
+		</locale>
+		<locale lang="DE">
+			<title>Paper Mario: Die Legende vom Äonentor</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Paper Mario: La Puerta Milenaria</title>
+			<synopsis />
+		</locale>
+		<locale lang="IT">
+			<title>Paper Mario: Il Portale Millenario</title>
+			<synopsis />
+		</locale>
+		<locale lang="FI">
+			<title>Paper Mario: The Thousand-Year Door</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>페이퍼 마리오 1000년의 문</title>
+			<synopsis />
+		</locale>
+		<locale lang="ZHCN">
+			<title>Paper Mario: The Thousand-year Door</title>
+			<synopsis />
+		</locale>
+		<developer>Intelligent Systems</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2004" month="11" day="12" />
+		<genre>action,role-playing,platformer</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="gamecube" required="true" />
+		</input>
+		<rom version="" name="Paper Mario: The Thousand-Year Door (Europe) (EN,FR,DE,ES,IT).iso" size="1459978240" crc="a624277b" md5="81321e8256205e3cfb71257e6ba2970f" sha1="e751145434aad75cc1f363ea25ec71e2b69f950e" />
+		<case color="000000" />
+	</game>
+	<game name="Animal Crossing (Europe) (EN,FR,DE,ES,IT)">
+		<id>GAFP01</id>
+		<type>GameCube</type>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>Animal Crossing</title>
+			<synopsis>Occasionally strange but completely addictive, Nintendo's Animal Crossing for the GameCube is not so much a game as a simulation of life on a small town. Players begin the game by setting out to live life on their own in a colorful town, where they are greeted by a seemingly endless supply of things to do and characters to meet.
+
+Time passes in Animal Crossing in real-time, as the month, day, season, and time of day matches that of the player's. Holiday seasons come and go in Animal Crossing, just as they would in the real world. Experience the freedom to fish, decorate your house, go bug catching, garden, write letters, and even play original Nintendo NES games in this imaginative, and addictive game.</synopsis>
+		</locale>
+		<locale lang="DE">
+			<title>Animal Crossing</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>Animal Crossing</title>
+			<synopsis />
+		</locale>
+		<locale lang="PT">
+			<title>Animal Crossing</title>
+			<synopsis />
+		</locale>
+		<locale lang="FI">
+			<title>Animal Crossing</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>동물의 숲</title>
+			<synopsis />
+		</locale>
+		<developer>Nintendo EAD</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2004" month="9" day="24" />
+		<genre>simulation</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="gamecube" required="true" />
+		</input>
+		<rom version="" name="Animal Crossing (Europe) (EN,FR,DE,ES,IT).iso" size="1459978240" crc="37b56050" md5="c5a4d1535655ddbc84a95c305fecda55" sha1="e5358089343299de67cbc87d8868dfe07baac44f" />
+		<case color="000000" versions="2" />
+	</game>
+	<game name="Pinball Hall of Fame: The Gottlieb Collection (USA) (EN)">
+		<id>GHFE4Z</id>
+		<type>GameCube</type>
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Pinball Hall of Fame: The Gottlieb Collection</title>
+			<synopsis>Pinball Hall of Fame features more than eight pinball tables from the '60s through the '90s. The game features realistic physics, detailed graphics, and sounds captured directly from the actual tables. A tutorial fly-through of each table helps you plan your strategy and make every shot count. Compete for the high score alone or against three of your friends. With enough play, you'll learn fun facts about each table and even unlock a bonus table.</synopsis>
+		</locale>
+		<locale lang="KO">
+			<title>핀볼 명예의 전당: 고틀리프 컬렉션</title>
+			<synopsis />
+		</locale>
+		<developer>FarSight Studios</developer>
+		<publisher>Crave Entertainment</publisher>
+		<date year="2005" month="3" day="20" />
+		<genre>pinball</genre>
+		<rating type="ESRB" value="E">
+			<descriptor>mild suggestive themes</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="gamecube" required="true" />
+		</input>
+		<rom version="1.00" name="Pinball Hall of Fame: The Gottlieb Collection (USA) (EN) (v1.00).iso" size="1459978240" crc="aa588203" md5="5dbd5ef2b1c70dfae4bb82055ee83200" sha1="b9d482889c6e517fc6e1a4ef5fac357743707cdb" />
+		<case color="000000" />
+	</game>
+	<game name="Harvest Moon: A Wonderful Life (Europe) (EN)">
+		<id>GYWPE9</id>
+		<type>GameCube</type>
+		<region>PAL</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Harvest Moon: A Wonderful Life</title>
+			<synopsis>The latest in the Harvest Moon series, a Wonderful Life pits gamers in a real-life simulation that spans the equivalent of 30 years. As you blossom from a young man into a mature adult you will be able to date, get married, and have a child that will eventually become a huge part of your life. For instance, you might have a boy who will grow to work side-by-side with you helping to farm your crops. So, having a child will have a huge affect on your life. The third-person roleplaying simulation features more than 40 characters to interact with as well as Game Boy Advance link-up. *NOTE- This game requires 47 blocks on a memory card to save, a standard memory card has only 59 blocks*</synopsis>
+		</locale>
+		<locale lang="KO">
+			<title>하베스트 문: 멋진 인생</title>
+			<synopsis />
+		</locale>
+		<developer>Natsume</developer>
+		<publisher>Ubisoft</publisher>
+		<date year="2004" month="6" day="24" />
+		<genre>role-playing</genre>
+		<rating type="PEGI" value="3" />
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="gamecube" required="true" />
+		</input>
+		<rom version="1.00" name="Harvest Moon: A Wonderful Life (Europe) (EN) (v1.00).iso" size="1459978240" crc="877aeb09" md5="9e9b1d087aef6e2993c7bbd9e7b2fcc9" sha1="d7678741a5f42db157b0ca2087ad38fb33f11c64" />
+		<case color="000000" versions="2" />
+	</game>
+	<game name="The Legend of Zelda: Twilight Princess (Europe) (EN,FR,DE,ES,IT,NL)">
+		<id>GZ2P01</id>
+		<type>GameCube</type>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT,NL</languages>
+		<locale lang="EN">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis>Link, a young man raised as a wrangler in a small, rural village, is ordered by the mayor to attend the Hyrule Summit. He sets off, oblivious to the dark fate that has descended upon the kingdom. When he enters the Twilight Realm that has covered Hyrule, he transforms into a wolf and is captured. A mysterious figure named Midna helps him break free, and with the aid of her magic, they set off to free the land from the shadows. Link must explore the vast land of Hyrule and uncover the mystery behind its plunge into darkness. As he does, he'll have to enlist the aid of friendly folk, solve puzzles and battle his way through dangerous dungeons. In the Twilight Realm, he’ll have to use his wolf abilities and Midna’s magic to bring light to the land. Besides his trusty sword and shield, Link will use his bow and arrows, fight while on horseback and use a wealth of other items, both new and old.</synopsis>
+		</locale>
+		<locale lang="DE">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis />
+		</locale>
+		<locale lang="NL">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis />
+		</locale>
+		<locale lang="FI">
+			<title>The Legend of Zelda: Twilight Princess</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>젤다의 전설: 황혼의 공주</title>
+			<synopsis />
+		</locale>
+		<developer>Nintendo EAD</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2006" month="12" day="15" />
+		<genre>action,adventure</genre>
+		<rating type="PEGI" value="12">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="gamecube" required="true" />
+		</input>
+		<rom version="1.00" name="The Legend of Zelda: Twilight Princess (Europe) (EN,FR,DE,ES,IT,NL) (v1.00).iso" size="1459978240" crc="61fe14da" md5="798abb94d649f7d117514578b2abfae1" sha1="2601822a488eeb86fb89db16ca8f29c2c953e1ca" />
+		<case color="000000" />
+	</game>
+	<game name="The Legend of Zelda: Collector's Edition (Europe) (EN,FR,DE,ES,IT)">
+		<id>PZLP01</id>
+		<type>GameCube</type>
+		<region>PAL</region>
+		<languages>EN,FR,DE,ES,IT</languages>
+		<locale lang="EN">
+			<title>The Legend of Zelda: Collector's Edition</title>
+			<synopsis>Bonus Legend of Zelda Disc that includes complete, emulated versions of The Legend of Zelda, Zelda II: The Adventure of Link, The Legend of Zelda: Ocarina of Time (standard version), and The Legend of Zelda: Majora's Mask. Also featured: The Legend of Zelda: The Wind Waker 20-minute demo, as well as Wind Waker and Zelda series retrospective video clips. All games are playable in progressive scan display. Both Nintendo 64 titles run emulated at a resolution of 640x480p (verus the original 320x240i).
+This disc was part of a 2003 holiday GameCube bundle and available by registration of two Nintendo titles. Also available in Japan as part of the Club Nintendo membership program for 500 points (or 150 when purchased with the Gamecube version of Legend of Zelda: Four Swords.)</synopsis>
+		</locale>
+		<locale lang="DE">
+			<title>The Legend of Zelda: Collector's Edition</title>
+			<synopsis />
+		</locale>
+		<locale lang="ES">
+			<title>The Legend of Zelda: Collector's Edition</title>
+			<synopsis />
+		</locale>
+		<locale lang="KO">
+			<title>젤다의 전설: 컬렉터즈 에디션</title>
+			<synopsis />
+		</locale>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2003" month="11" day="14" />
+		<genre>action,adventure,compilation,demo</genre>
+		<rating type="PEGI" value="7">
+			<descriptor>violence</descriptor>
+		</rating>
+		<wi-fi players="0" />
+		<input players="1">
+			<control type="wiimote" required="true" />
+			<control type="gamecube" required="true" />
+		</input>
+		<save blocks="36" copy="true" move="true" />
+		<rom version="" name="The Legend of Zelda: Collector's Edition (Europe) (EN,FR,DE,ES,IT).iso" size="1459978240" crc="667329d4" md5="1c9fa0c8adc9584e5169d4cfb51425f3" sha1="fa16772e967ad667ebff39fb6b035ff1f80bc8e4" />
+		<case color="4b0082" />
+	</game>
+	<game name="New Super Mario Bros. Wii (USA) (EN,FR,ES)">
+		<id>SMNE01</id>
+		<type/>
+		<region>NTSC-U</region>
+		<languages>EN,FR,ES</languages>
+		<locale lang="EN">
+			<title>New Super Mario Bros. Wii</title>
+			<synopsis>Developers at Nintendo have dreamed of creating a simultaneous multiplayer Super Mario Bros. game for decades. The Wii console finally makes that dream come true for everyone this holiday season. Now players can navigate the side-scrolling worlds alone as before or invite up to three others to join them at the same time on the same level at any point in the game for competitive and cooperative multiplayer fun in New Super Mario Bros. Wii. With the multiplayer mode, the newest installment of the most popular video game franchise is designed to bring yet another type of family entertainment into living rooms and engage groups of friends in fast-paced Super Mario Bros. fun.</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>New Super Mario Bros. Wii</title>
+			<synopsis/>
+		</locale>
+		<locale lang="DE">
+			<title>New Super Mario Bros. Wii</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ES">
+			<title>New Super Mario Bros. Wii</title>
+			<synopsis/>
+		</locale>
+		<locale lang="IT">
+			<title>New Super Mario Bros. Wii</title>
+			<synopsis/>
+		</locale>
+		<locale lang="NL">
+			<title>New Super Mario Bros. Wii</title>
+			<synopsis/>
+		</locale>
+		<locale lang="PT">
+			<title>New Super Mario Bros. Wii</title>
+			<synopsis/>
+		</locale>
+		<locale lang="KO">
+			<title>뉴 슈퍼 마리오 브라더스 Wii</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ZHTW">
+			<title>新超級瑪利歐兄弟Wii(美)</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ZHCN">
+			<title>新超级马里奥兄弟Wii(美)</title>
+			<synopsis/>
+		</locale>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<date year="2009" month="11" day="15"/>
+		<genre>action,platformer</genre>
+		<rating type="ESRB" value="E">
+			<descriptor>comic mischief</descriptor>
+		</rating>
+		<wi-fi players="0"/>
+		<input players="4">
+			<control type="wiimote" required="true"/>
+			<control type="nunchuk" required="false"/>
+		</input>
+		<rom version="1" name="New Super Mario Bros. Wii (USA) (EN,FR,ES) (v1).iso" size="4699979776" crc="1cc03c30" md5="05022377c66dcc13dd8308b333c202db" sha1="aa7b134a7606435ddcd735f2964ebdecde38c2ef"/>
+		<rom version="2" name="New Super Mario Bros. Wii (USA) (EN,FR,ES) (v2).iso" size="4699979776" crc="8c30d1d7" md5="b31a7da0d493ec1f558b4e1899406a14" sha1="9ac7242a5feebe1d0a6e2775c21f482c471b2240"/>
+		<case color="ff0000" versions="3"/>
+	</game>
+	<game name="Zack &amp; Wiki: Quest for Barbaros' Treasure (USA) (EN)">
+		<id>RTZE08</id>
+		<type/>
+		<region>NTSC-U</region>
+		<languages>EN</languages>
+		<locale lang="EN">
+			<title>Zack &amp; Wiki: Quest for Barbaros' Treasure</title>
+			<synopsis>As a little pirate with big dreams, Zack doesn't just have his sights set on mere treasure or spectacularly speedy pirate ships - he wants to be the greatest pirate who ever lived! To reach that lofty goal, he is going to have to outwit, outsmart and outduel every obstacle that gets in his way. It's a good thing he's found his new enchanted pal, Wiki, a magical hand bell with the power to transform any object into something practical. Get ready to explore seven vibrant and fantastic lands, from lush jungles and frigid ice temples to colossal castles and floating airships. Each level contains multiple sub-levels of peril, puzzles and plunder. Play alone or as a group to work through each increasingly complex puzzle. Use the Wii Remote to navigate, open objects, transform items and unlock new pathways with a whole new variety of methods. Even boss battles are puzzle-based, so you'll need to think on your feet!</synopsis>
+		</locale>
+		<locale lang="FR">
+			<title>Zack &amp; Wiki : Le Trésor de Barbaros</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ES">
+			<title>Zack &amp; Wiki: Quest for Barbaros' Treasure</title>
+			<synopsis/>
+		</locale>
+		<locale lang="IT">
+			<title>Zack &amp; Wiki: Il Tesoro del Pirata Barbaros</title>
+			<synopsis/>
+		</locale>
+		<locale lang="KO">
+			<title>잭 &amp; 위키: 발바로스의 보물 모험</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ZHTW">
+			<title>寶島Z 紅鬍子的秘寶(美)</title>
+			<synopsis/>
+		</locale>
+		<locale lang="ZHCN">
+			<title>宝岛Z 巴尔巴罗斯的秘宝(美)</title>
+			<synopsis/>
+		</locale>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<date year="2007" month="10" day="23"/>
+		<genre>adventure,puzzle,point-and-click</genre>
+		<rating type="ESRB" value="E">
+			<descriptor>cartoon violence</descriptor>
+		</rating>
+		<wi-fi players="0"/>
+		<input players="1">
+			<control type="wiimote" required="true"/>
+			<control type="nunchuk" required="false"/>
+		</input>
+		<rom version="0" name="Zack &amp; Wiki: Quest for Barbaros' Treasure (USA) (EN).iso" size="4699979776" crc="f751b21f" md5="35c196aafdb90640169b696939c4d97a" sha1="f588c59cd239ce5f052c63a935a07916d4a0926e"/>
+	</game>
+</datafile>
