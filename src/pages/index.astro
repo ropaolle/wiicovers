@@ -1,16 +1,9 @@
 ---
 import games from "../assets/data/games.json";
-import Welcome from "../components/Welcome.astro";
+import Games from "../components/Games.astro";
 import Layout from "../layouts/Layout.astro";
-
-// console.log(games[0].title);
-
-games.forEach((game) => {
-  console.log(game.title);
-});
-
 ---
 
 <Layout>
-  <Welcome />
+  <Games games={games} />
 </Layout>
