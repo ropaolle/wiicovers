@@ -1,4 +1,6 @@
 ---
+import Wii from '../assets/wii1.svg';
+
 type Game = {
   src: string;
   title: string;
@@ -20,6 +22,33 @@ interface Props {
   games: Game[];
 }
 
+// wiimote, motionplus, nunchuk, classiccontroller, gamecube, mii, wiispeak, keyboard, zapper and microphone
+const getUnicodeCharacter = (inputType: string): string => {
+  switch (inputType) {
+    case "wiimote":
+      return "📱";
+    case "motionplus":
+      return "⭐";
+    case "nunchuk":
+      return "🕹️";
+    case "classiccontroller":
+    case "gamecube":
+      return "🎮";
+    case "mii":
+      return "👤";
+    case "wiispeak":
+      return "🎙️";
+    case "keyboard":
+      return "⌨️";
+    case "zapper":
+      return "🔫";
+    case "microphone":
+      return "🎤";
+    default:
+      return inputType;
+  }
+};
+
 const { title, platform, games } = Astro.props;
 ---
 
@@ -31,6 +60,12 @@ const { title, platform, games } = Astro.props;
     .map((game) => (
       <li class="game-card game-card--gamecube">
         <img src={game.src} alt={game.title} title={game.synopsis} />
+        <span class="controllers">
+          {Object.values(game.inputs).map((input) => (
+            <span class="game-label2 label-info2">{getUnicodeCharacter(input.type)}</span>
+          ))}
+          <span><Wii /></span>
+        </span>
         <div class="info-panel">
           <div class="game-title" title={game.title}>
             {game.title}
@@ -68,15 +103,19 @@ const { title, platform, games } = Astro.props;
   }
 
   .game-card {
+    position: relative;
     border: 2px solid #ddd;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+    display: flex;
+    flex-direction: column;
     min-width: 0;
     background-color: #f9f9f9;
   }
 
   .game-card img {
     display: block;
+    flex: none;
     object-fit: contain;
     width: 100%;
   }
@@ -92,9 +131,23 @@ const { title, platform, games } = Astro.props;
     font-size: 0.8rem;
     color: #777;
     display: flex;
+    flex: 1;
     flex-direction: column;
-    justify-content: space-between;
   }
+
+  .game-card .controllers {
+    position: absolute;
+    background-color: hsla(49, 9%, 64%, 0.35);
+    left: 0.5rem;
+    top: 0.5rem;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    /* gap: 0.2rem; */
+  }
+
   .game-card .game-title {
     color: #666;
     font-weight: bold;
@@ -109,7 +162,8 @@ const { title, platform, games } = Astro.props;
     display: flex;
     flex-wrap: wrap;
     gap: 0.3rem;
-    margin-top: 0.3rem;
+    margin-top: auto;
+    padding-top: 0.3rem;
   }
 
   .game-card .game-region {
