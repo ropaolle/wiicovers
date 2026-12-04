@@ -1,0 +1,82 @@
+---
+type Game = {
+  src: string;
+  title: string;
+  synopsis: string;
+  id: string;
+  type: string;
+  region: string;
+  date: string;
+  genre: string;
+  inputs: {
+    type: string;
+    required: string;
+  };
+};
+
+interface Props {
+  title: string;
+  platform: string;
+  games: Game[];
+}
+
+const { title, platform, games } = Astro.props;
+---
+
+<h2 id="games-heading">{title}</h2>
+
+<ul class="games-grid">
+  {games
+    .filter((game) => game.type === platform)
+    .map((game) => (
+      <li class="game-card game-card--gamecube">
+        <img src={game.src} alt={game.title} />
+        <div class="info-panel">
+          <div>{game.title}</div>
+        </div>
+      </li>
+    ))}
+</ul>
+
+<style>
+  h2 {
+    font-size: 2rem;
+    margin: 0.75rem 0 0;
+  }
+
+  .games-grid {
+    align-items: stretch;
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .game-card {
+    border: 2px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+    min-width: 0;
+    overflow: hidden;
+    background-color: #f9f9f9;
+  }
+
+  .game-card img {
+    /* aspect-ratio: 3 / 4; */
+    display: block;
+    object-fit: contain;
+    width: 100%;
+  }
+
+  .game-card--gamecube img {
+    aspect-ratio: 100 / 141;
+    object-fit: cover;
+    object-position: right center;
+  }
+
+  .game-card .info-panel {
+    padding: 0.5rem;
+  }
+</style>

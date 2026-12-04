@@ -1,9 +1,17 @@
 ---
-import games from "../assets/data/games.json";
-import Games from "../components/Games.astro";
+import gamesData from "../assets/data/games.json";
+import GamesView from "../components/Games.astro";
 import Layout from "../layouts/Layout.astro";
+import type { ImageMetadata } from "astro";
+
+const gallery = import.meta.glob<ImageMetadata>("../assets/gallery/*.webp", {
+  eager: true,
+  import: "default",
+});
+
+const games = gamesData.map((game) => ({ ...game, src: gallery[`../assets/gallery/${game.id}.webp`]?.src || "" }));
 ---
 
 <Layout>
-  <Games games={games} />
+  <GamesView games={games} />
 </Layout>
