@@ -47,7 +47,7 @@ const { title, platform, games } = Astro.props;
   .games-grid {
     align-items: stretch;
     display: grid;
-    gap: 1.5rem;
+    gap: 2rem;
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     list-style: none;
     margin: 0;
@@ -55,16 +55,15 @@ const { title, platform, games } = Astro.props;
   }
 
   .game-card {
-    border: 2px solid #eee;
+    border: 2px solid #ddd;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
-    min-width: 0;
-    overflow: hidden;
+    /* min-width: 0; */
+    /* overflow: hidden; */
     background-color: #f9f9f9;
   }
 
   .game-card img {
-    /* aspect-ratio: 3 / 4; */
     display: block;
     object-fit: contain;
     width: 100%;
