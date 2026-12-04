@@ -30,10 +30,14 @@ const { title, platform, games } = Astro.props;
     .filter((game) => game.type === platform)
     .map((game) => (
       <li class="game-card game-card--gamecube">
-        <img src={game.src} alt={game.title} />
+        <img src={game.src} alt={game.title} title={game.synopsis} />
         <div class="info-panel">
           <div class="game-title" title={game.title}>
             {game.title}
+          </div>
+          <div class="game-region">
+            <div>{game.date}</div>
+            <div>{game.region}</div>
           </div>
           <div class="game-genre">
             {game.genre.split(",").map((genre) => (
@@ -41,7 +45,6 @@ const { title, platform, games } = Astro.props;
             ))}
           </div>
           {/* <div>{game.region}</div> */}
-          {/* <div>{game.date}</div> */}
           {/* <div>{game.synopsis}</div> */}
         </div>
       </li>
@@ -86,14 +89,20 @@ const { title, platform, games } = Astro.props;
 
   .game-card .info-panel {
     padding: 0.5rem;
+    font-size: 0.8rem;
+    color: #777;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
   .game-card .game-title {
     color: #666;
-    font-size: 0.9rem;
     font-weight: bold;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+    margin-bottom: 0.3rem;
+    font-size: 1rem;
   }
 
   .game-card .game-genre {
@@ -101,6 +110,11 @@ const { title, platform, games } = Astro.props;
     flex-wrap: wrap;
     gap: 0.3rem;
     margin-top: 0.3rem;
+  }
+
+  .game-card .game-region {
+    display: flex;
+    justify-content: space-between;
   }
 
   .game-card .game-label {
