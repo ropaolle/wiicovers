@@ -1,0 +1,169 @@
+:root {
+  --case-width: 190px;
+  --case-height: 270px;
+  --case-depth: 20px;
+  --half-depth: 10px;
+  --wrap-width: 400px; /* (190 * 2) + 20 */
+  --cover-url: url('your-wrap-around-cover.jpg');
+  --plastic-black: #121214;
+}
+
+.dvd-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 60px auto;
+}
+
+.scene {
+  width: var(--case-width);
+  height: var(--case-height);
+  perspective: 1200px;
+  position: relative;
+  margin-bottom: 36px;
+}
+
+/* Grounded floor shadow underneath the case */
+.scene::after {
+  content: '';
+  position: absolute;
+  bottom: -18px;
+  left: -12px;
+  width: calc(var(--case-width) + 24px);
+  height: 28px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0.55) 0%,
+    rgba(0, 0, 0, 0.2) 50%,
+    rgba(0, 0, 0, 0) 75%
+  );
+  transform: rotateX(75deg);
+  filter: blur(4px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.dvd-case {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  /* Front view with spine angled toward viewer */
+  transform: rotateY(35deg);
+  transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Back view (180deg flip while keeping the spine angled toward viewer) */
+.dvd-case.is-flipped {
+  transform: rotateY(145deg);
+}
+
+.face {
+  position: absolute;
+  box-sizing: border-box;
+}
+
+/* Shared wrap-around cover mapping */
+.front, .back, .spine {
+  background-image: var(--cover-url);
+  background-size: var(--wrap-width) var(--case-height);
+  background-repeat: no-repeat;
+}
+
+/* Front Cover (Right slice of wrap-around image) */
+.front {
+  width: var(--case-width);
+  height: var(--case-height);
+  background-position: right center;
+  transform: translateZ(var(--half-depth));
+  border-top: 3px solid var(--plastic-black);
+  border-bottom: 3px solid var(--plastic-black);
+  border-right: 3px solid var(--plastic-black);
+  border-radius: 0 3px 3px 0;
+}
+
+/* Glossy plastic sheen */
+.front::after, .back::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.25) 0%,
+    rgba(255, 255, 255, 0.04) 45%,
+    rgba(0, 0, 0, 0.18) 100%
+  );
+  pointer-events: none;
+}
+
+/* Back Cover (Left slice of wrap-around image) */
+.back {
+  width: var(--case-width);
+  height: var(--case-height);
+  background-position: left center;
+  transform: rotateY(180deg) translateZ(var(--half-depth));
+  border-top: 3px solid var(--plastic-black);
+  border-bottom: 3px solid var(--plastic-black);
+  border-left: 3px solid var(--plastic-black);
+  border-radius: 3px 0 0 3px;
+}
+
+/* Spine (Center slice of wrap-around image) */
+.spine {
+  width: var(--case-depth);
+  height: var(--case-height);
+  left: calc((var(--case-width) - var(--case-depth)) / 2);
+  background-position: center center;
+  transform: rotateY(-90deg) translateZ(calc(var(--case-width) / 2));
+  border-top: 3px solid var(--plastic-black);
+  border-bottom: 3px solid var(--plastic-black);
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.5);
+}
+
+/* Right Opening Edge (Black plastic clasp side) */
+.right-edge {
+  width: var(--case-depth);
+  height: var(--case-height);
+  left: calc((var(--case-width) - var(--case-depth)) / 2);
+  background: linear-gradient(to right, #1f1f22, #0c0c0e, #1f1f22);
+  transform: rotateY(90deg) translateZ(calc(var(--case-width) / 2));
+  border-radius: 2px;
+}
+
+/* Top & Bottom Black Plastic Case Edges */
+.top, .bottom {
+  width: var(--case-width);
+  height: var(--case-depth);
+  top: calc((var(--case-height) - var(--case-depth)) / 2);
+  background: linear-gradient(to bottom, #1f1f22, #0c0c0e, #1f1f22);
+  border: 1px solid #2a2a2e;
+}
+
+.top {
+  transform: rotateX(90deg) translateZ(calc(var(--case-height) / 2));
+}
+
+.bottom {
+  transform: rotateX(-90deg) translateZ(calc(var(--case-height) / 2));
+}
+
+/* Flip Button */
+.flip-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #1e1e22;
+  border: 1px solid #38383f;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.flip-btn:hover {
+  background-color: #2e2e34;
+}
+
+.flip-btn:active {
+  transform: scale(0.97);
+}

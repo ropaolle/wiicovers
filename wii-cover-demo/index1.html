@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Web Page</title>
+  <link rel="stylesheet" href="./styles1.css">
+</head>
+
+<body>
+
+
+  <div class="dvd-wrapper">
+    <div class="scene">
+      <div class="dvd-case" id="dvdCase">
+        <div class="face front"></div>
+        <div class="face back"></div>
+        <div class="face spine"></div>
+        <div class="face right-edge"></div>
+        <div class="face top"></div>
+        <div class="face bottom"></div>
+      </div>
+    </div>
+
+    <button type="button" class="flip-btn" id="flipBtn">Flip to Back</button>
+  </div>
+
+  <script>
+    const dvdCase = document.getElementById('dvdCase');
+    const flipBtn = document.getElementById('flipBtn');
+
+    flipBtn.addEventListener('click', () => {
+      const isFlipped = dvdCase.classList.toggle('is-flipped');
+      flipBtn.textContent = isFlipped ? 'Flip to Front' : 'Flip to Back';
+    });
+  </script>
+
+</body>
+
+</html>
