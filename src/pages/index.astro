@@ -14,7 +14,8 @@ const games = gamesData.map((game) => ({ ...game, src: gallery[`../assets/galler
 
 games.forEach((game) => {
   
-    console.warn(`Missing image for game: ${game.inputs.map((input) => input.type).join(", ")}`);
+    // console.warn(`Missing image for game: ${game.inputs.map((input) => input.type).join(", ")}`);
+    console.warn(`Missing image for game: ${game.inputs.filter((input) => input.required === "true").map((input) => input.type).join(", ")}`);
   
 });
 

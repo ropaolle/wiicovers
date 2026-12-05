@@ -9,6 +9,10 @@ wiidb.xml mention different controllers like
 But it also mention 
 
 
+https://thenounproject.com/icon/nintendo-64-controller-208206/?utm_source=nounproject&utm_campaign=icon_match&utm_content=match_page
+
+
+
 Can you find unicode images that corresponds to each typ, i.e. 
 wiimote, motionplus, nunchuk, classiccontroller, gamecube, mii, wiispeak, keyboard, zapper and microphone
 

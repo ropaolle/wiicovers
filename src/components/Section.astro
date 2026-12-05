@@ -1,5 +1,10 @@
 ---
-import Wii from '../assets/wii1.svg';
+// import Wii from "../assets/wii1.svg";
+// import Wii2 from "../assets/wii2.svg";
+import Wii3 from "../assets/wii3.svg";
+import Wii4 from "../assets/wii4.svg";
+import Wii5 from "../assets/wii5.svg";
+import Wii6 from "../assets/wii6.svg";
 
 type Game = {
   src: string;
@@ -25,6 +30,8 @@ interface Props {
 // wiimote, motionplus, nunchuk, classiccontroller, gamecube, mii, wiispeak, keyboard, zapper and microphone
 const getUnicodeCharacter = (inputType: string): string => {
   switch (inputType) {
+    case "gamecube":
+      return "🎮";
     case "wiimote":
       return "📱";
     case "motionplus":
@@ -32,8 +39,6 @@ const getUnicodeCharacter = (inputType: string): string => {
     case "nunchuk":
       return "🕹️";
     case "classiccontroller":
-    case "gamecube":
-      return "🎮";
     case "mii":
       return "👤";
     case "wiispeak":
@@ -61,10 +66,28 @@ const { title, platform, games } = Astro.props;
       <li class="game-card game-card--gamecube">
         <img src={game.src} alt={game.title} title={game.synopsis} />
         <span class="controllers">
-          {Object.values(game.inputs).map((input) => (
+          {/* {Object.values(game.inputs).map((input) => (
             <span class="game-label2 label-info2">{getUnicodeCharacter(input.type)}</span>
-          ))}
-          <span><Wii /></span>
+          ))} */}
+          {/* <span ><Wii class="svgicon" /></span>
+          <span ><Wii2 class="svgicon" /></span> */}
+          <div>
+            <Wii3 />
+          </div>
+          <div>
+            <Wii4 />
+          </div>
+          <div>
+            <Wii5 />
+          </div>
+          <div>
+            <Wii6 />
+          </div>
+          {/* <span class="svgicon"><Wii2 /></span>
+          <span class="svgicon"><Wii3 /></span>
+          <span class="svgicon"><Wii4 /></span>
+          <span class="svgicon"><Wii5 /></span> */}
+          {/* <span><Wii2 /></span> */}
         </span>
         <div class="info-panel">
           <div class="game-title" title={game.title}>
@@ -90,6 +113,17 @@ const { title, platform, games } = Astro.props;
   h2 {
     font-size: 2rem;
     margin: 0.75rem 0 0;
+  }
+
+  .svg {
+    height: 100%;
+    width: 100%;
+  }
+
+  .svgicon {
+    color: #777;
+    width: 2rem;
+    /* height: 2rem; */
   }
 
   .games-grid {
@@ -144,8 +178,9 @@ const { title, platform, games } = Astro.props;
     border-radius: 4px;
     display: flex;
     flex-direction: column;
-    font-size: 1.5rem;
+    /* font-size: 2rem; */
     /* gap: 0.2rem; */
+    /* max-height: 4rem; */
   }
 
   .game-card .game-title {
