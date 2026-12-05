@@ -1,10 +1,15 @@
 ---
-// import Wii from "../assets/wii1.svg";
-// import Wii2 from "../assets/wii2.svg";
-import Wii3 from "../assets/wii3.svg";
-import Wii4 from "../assets/wii4.svg";
-import Wii5 from "../assets/wii5.svg";
-import Wii6 from "../assets/wii6.svg";
+import WiiNonchuk from "../assets/wii-nonchuk.svg";
+import WiiMote from "../assets/wii-mote.svg";
+import WiiMotionplus from "../assets/wii-motionplus.svg";
+import WiiClassic from "../assets/wii-classic.svg";
+import GameCube from "../assets/gamecube.svg";
+
+type Inputs = {
+  [x: string]: any;
+  type: string;
+  required: string;
+};
 
 type Game = {
   src: string;
@@ -15,10 +20,7 @@ type Game = {
   region: string;
   date: string;
   genre: string;
-  inputs: {
-    type: string;
-    required: string;
-  };
+  inputs: Inputs[];
 };
 
 interface Props {
@@ -27,31 +29,17 @@ interface Props {
   games: Game[];
 }
 
-// wiimote, motionplus, nunchuk, classiccontroller, gamecube, mii, wiispeak, keyboard, zapper and microphone
-const getUnicodeCharacter = (inputType: string): string => {
-  switch (inputType) {
-    case "gamecube":
-      return "🎮";
-    case "wiimote":
-      return "📱";
-    case "motionplus":
-      return "⭐";
-    case "nunchuk":
-      return "🕹️";
-    case "classiccontroller":
-    case "mii":
-      return "👤";
-    case "wiispeak":
-      return "🎙️";
-    case "keyboard":
-      return "⌨️";
-    case "zapper":
-      return "🔫";
-    case "microphone":
-      return "🎤";
-    default:
-      return inputType;
+const checkController = (game: Game, controllerType: string): boolean => {
+  const isMotionplus = game.inputs.some((input) => input.type === "motionplus" && input.required === "true");
+
+  if (controllerType === "classiccontroller") {
+    return game.inputs.some((input) => input.type === controllerType);
+  } else if (controllerType === "motionplus") {
+    return isMotionplus;
+  } else if (controllerType === "wiimote") {
+    return !isMotionplus && game.inputs.some((input) => input.type === controllerType && input.required === "true");
   }
+  return game.inputs.some((input) => input.type === controllerType && input.required === "true");
 };
 
 const { title, platform, games } = Astro.props;
@@ -65,30 +53,15 @@ const { title, platform, games } = Astro.props;
     .map((game) => (
       <li class="game-card game-card--gamecube">
         <img src={game.src} alt={game.title} title={game.synopsis} />
-        <span class="controllers">
-          {/* {Object.values(game.inputs).map((input) => (
-            <span class="game-label2 label-info2">{getUnicodeCharacter(input.type)}</span>
-          ))} */}
-          {/* <span ><Wii class="svgicon" /></span>
-          <span ><Wii2 class="svgicon" /></span> */}
-          <div>
-            <Wii3 />
+        <div class="controllers" title={JSON.stringify(game.inputs, null, 2)}>
+          <div class="controller-pair">
+            {checkController(game, "nunchuk") && <WiiNonchuk />}
+            {checkController(game, "motionplus") && <WiiMotionplus />}
+            {checkController(game, "wiimote") && <WiiMote />}
           </div>
-          <div>
-            <Wii4 />
-          </div>
-          <div>
-            <Wii5 />
-          </div>
-          <div>
-            <Wii6 />
-          </div>
-          {/* <span class="svgicon"><Wii2 /></span>
-          <span class="svgicon"><Wii3 /></span>
-          <span class="svgicon"><Wii4 /></span>
-          <span class="svgicon"><Wii5 /></span> */}
-          {/* <span><Wii2 /></span> */}
-        </span>
+          {checkController(game, "gamecube") && <GameCube />}
+          {checkController(game, "classiccontroller") && <WiiClassic />}
+        </div>
         <div class="info-panel">
           <div class="game-title" title={game.title}>
             {game.title}
@@ -102,8 +75,6 @@ const { title, platform, games } = Astro.props;
               <span class="game-label label-info">{genre.trim()}</span>
             ))}
           </div>
-          {/* <div>{game.region}</div> */}
-          {/* <div>{game.synopsis}</div> */}
         </div>
       </li>
     ))}
@@ -112,18 +83,7 @@ const { title, platform, games } = Astro.props;
 <style>
   h2 {
     font-size: 2rem;
-    margin: 0.75rem 0 0;
-  }
-
-  .svg {
-    height: 100%;
-    width: 100%;
-  }
-
-  .svgicon {
-    color: #777;
-    width: 2rem;
-    /* height: 2rem; */
+    margin: 2rem 0 1rem 0;
   }
 
   .games-grid {
@@ -171,16 +131,27 @@ const { title, platform, games } = Astro.props;
 
   .game-card .controllers {
     position: absolute;
-    background-color: hsla(49, 9%, 64%, 0.35);
+    background-color: hsla(49, 9%, 64%, 0.45);
     left: 0.5rem;
     top: 0.5rem;
-    padding: 0.2rem 0.4rem;
+    padding: 0.4rem 0.2rem;
     border-radius: 4px;
     display: flex;
+    align-items: center;
     flex-direction: column;
-    /* font-size: 2rem; */
-    /* gap: 0.2rem; */
-    /* max-height: 4rem; */
+  }
+
+  .game-card .controllers .controller-pair {
+    display: flex;
+    flex-direction: row;
+    /* gap: 0; */
+  }
+
+  .game-card .controllers svg {
+    display: block;
+    flex: none;
+    width: 1.8rem;
+    height: 1.8rem;
   }
 
   .game-card .game-title {
@@ -209,8 +180,8 @@ const { title, platform, games } = Astro.props;
   .game-card .game-label {
     padding: 0.2rem 0.4rem;
     border-radius: 4px;
-    background-color: #e0f2fe; /* Sky 100 */
-    color: #0369a1; /* Sky 700 */
+    background-color: #e0f2fe;
+    color: #0369a1;
     font-size: 0.7rem;
     box-sizing: border-box;
     max-width: 100%;
