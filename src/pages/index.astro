@@ -1,11 +1,17 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import gamesData from "../assets/data/games.json";
+import GamesView from "../components/Games.astro";
+import Layout from "../layouts/Layout.astro";
+import type { ImageMetadata } from "astro";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const gallery = import.meta.glob<ImageMetadata>("../assets/gallery/*.webp", {
+  eager: true,
+  import: "default",
+});
+
+const games = gamesData.map((game) => ({ ...game, src: gallery[`../assets/gallery/${game.id}.webp`]?.src || "" }));
 ---
 
 <Layout>
-	<Welcome />
+  <GamesView games={games} />
 </Layout>

@@ -1,0 +1,88 @@
+---
+import Section from "../components/Section.astro";
+
+const { games } = Astro.props;
+---
+
+<section aria-labelledby="games-heading">
+  <h1>Wii Games 2026</h1>
+  <div class="game-filter">
+    <label for="game-filter">Filter games by title or genre</label>
+    <input id="game-filter" type="search" placeholder="Search games" autocomplete="off" />
+    <p id="game-count" class="game-count" aria-live="polite">
+      Showing {games.length} of {games.length} games
+    </p>
+  </div>
+  <Section title="GameCube" platform="GameCube" games={games} />
+  <Section title="Wii" platform="" games={games} />
+  <Section title="WiiWare" platform="WiiWare" games={games} />
+</section>
+
+<script>
+  const filterInput = document.querySelector<HTMLInputElement>("#game-filter");
+  const gameCards = document.querySelectorAll<HTMLElement>(".game-card");
+  const gameCount = document.querySelector<HTMLElement>("#game-count");
+
+  const updateGameCount = () => {
+    const visibleCount = Array.from(gameCards).filter((card) => !card.hidden).length;
+    if (gameCount) {
+      gameCount.textContent = `Showing ${visibleCount} of ${gameCards.length} games`;
+    }
+  };
+
+  filterInput?.addEventListener("input", () => {
+    const query = filterInput.value.trim().toLowerCase();
+
+    gameCards.forEach((card) => {
+      const titleMatches = card.dataset.title?.toLowerCase().includes(query) ?? false;
+      const genreMatches = card.dataset.genre?.toLowerCase().includes(query) ?? false;
+      card.hidden = query !== "" && !titleMatches && !genreMatches;
+    });
+
+    updateGameCount();
+  });
+
+  updateGameCount();
+</script>
+
+<style>
+  section {
+    font-family:
+      Inter,
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .game-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 2rem;
+    max-width: 32rem;
+  }
+
+  .game-filter input {
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font: inherit;
+    padding: 0.6rem 0.75rem;
+  }
+
+  .game-count {
+    color: #666;
+    font-size: 0.875rem;
+    margin: 0;
+  }
+</style>

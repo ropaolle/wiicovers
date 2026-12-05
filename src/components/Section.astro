@@ -1,0 +1,196 @@
+---
+import WiiNonchuk from "../assets/wii-nonchuk.svg";
+import WiiMote from "../assets/wii-mote.svg";
+import WiiMotionplus from "../assets/wii-motionplus.svg";
+import WiiClassic from "../assets/wii-classic.svg";
+import GameCube from "../assets/gamecube.svg";
+
+type Inputs = {
+  [x: string]: any;
+  type: string;
+  required: string;
+};
+
+type Game = {
+  src: string;
+  title: string;
+  synopsis: string;
+  id: string;
+  type: string;
+  region: string;
+  date: string;
+  genre: string;
+  inputs: Inputs[];
+};
+
+interface Props {
+  title: string;
+  platform: string;
+  games: Game[];
+}
+
+const checkController = (game: Game, controllerType: string): boolean => {
+  const isMotionplus = game.inputs.some((input) => input.type === "motionplus" && input.required === "true");
+
+  if (controllerType === "classiccontroller") {
+    return game.inputs.some((input) => input.type === controllerType);
+  } else if (controllerType === "motionplus") {
+    return isMotionplus;
+  } else if (controllerType === "wiimote") {
+    return !isMotionplus && game.inputs.some((input) => input.type === controllerType && input.required === "true");
+  }
+  return game.inputs.some((input) => input.type === controllerType && input.required === "true");
+};
+
+const { title, platform, games } = Astro.props;
+---
+
+<h2 id="games-heading">{title}</h2>
+
+<ul class="games-grid">
+  {games
+    .filter((game) => game.type === platform)
+    .map((game) => (
+      <li class="game-card game-card--gamecube" data-title={game.title} data-genre={game.genre}>
+        <img src={game.src} alt={game.title} title={game.synopsis} />
+        <div class="controllers" title={JSON.stringify(game.inputs, null, 2)}>
+          <div class="controller-pair">
+            {checkController(game, "nunchuk") && <WiiNonchuk />}
+            {checkController(game, "motionplus") && <WiiMotionplus />}
+            {checkController(game, "wiimote") && <WiiMote />}
+          </div>
+          {checkController(game, "gamecube") && <GameCube />}
+          {checkController(game, "classiccontroller") && <WiiClassic />}
+        </div>
+        <div class="info-panel">
+          <div class="game-title" title={game.title}>
+            {game.title}
+          </div>
+          <div class="game-region">
+            <div>{game.date}</div>
+            <div>{game.region}</div>
+          </div>
+          <div class="game-genre">
+            {game.genre.split(",").map((genre) => (
+              <span class="game-label label-info">{genre.trim()}</span>
+            ))}
+          </div>
+        </div>
+      </li>
+    ))}
+</ul>
+
+<style>
+  h2 {
+    font-size: 2rem;
+    margin: 2rem 0 1rem 0;
+  }
+
+  .games-grid {
+    align-items: stretch;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .game-card {
+    position: relative;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background-color: #f9f9f9;
+  }
+
+  .game-card[hidden] {
+    display: none;
+  }
+
+  .game-card img {
+    display: block;
+    flex: none;
+    object-fit: contain;
+    width: 100%;
+  }
+
+  .game-card--gamecube img {
+    aspect-ratio: 100 / 141;
+    object-fit: cover;
+    object-position: right center;
+  }
+
+  .game-card .info-panel {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    color: #777;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  .game-card .controllers {
+    position: absolute;
+    background-color: hsla(49, 9%, 64%, 0.45);
+    left: 0.5rem;
+    top: 0.5rem;
+    padding: 0.4rem 0.2rem;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .game-card .controllers .controller-pair {
+    display: flex;
+    flex-direction: row;
+    /* gap: 0; */
+  }
+
+  .game-card .controllers svg {
+    display: block;
+    flex: none;
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+
+  .game-card .game-title {
+    color: #666;
+    font-weight: bold;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-bottom: 0.3rem;
+    font-size: 1rem;
+  }
+
+  .game-card .game-genre {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: auto;
+    padding-top: 0.3rem;
+  }
+
+  .game-card .game-region {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .game-card .game-label {
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.7rem;
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-weight: bold;
+  }
+</style>
